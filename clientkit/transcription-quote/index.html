@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Transcription &amp; Subtitling Quote Calculator — Per-Minute Rates, Speakers, Rush | ClientKit</title>
+<meta name="description" content="Quote a transcription, captioning or subtitling job in minutes: per-audio-minute rate by service, speaker and audio-quality surcharges, timestamps, translated subtitles, minimum fee, rush and a realistic turnaround. Print or save as PDF. Free, no signup, nothing leaves your browser.">
+<link rel="canonical" href="https://victorferreira196.github.io/clientkit/transcription-quote/">
+<meta property="og:title" content="Free Transcription &amp; Subtitling Quote Calculator">
+<meta property="og:description" content="Enter the runtime, speakers and audio quality — get a priced transcription or subtitling quote with turnaround, ready to send.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"ClientKit Transcription & Subtitling Quote Calculator","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://victorferreira196.github.io/clientkit/transcription-quote/"}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"How do freelance transcriptionists price their work?","acceptedAnswer":{"@type":"Answer","text":"Most charge per audio minute (the length of the recording, not the time spent typing). Full verbatim, many speakers, heavy accents or poor audio cost more, and timestamps, speaker labels and rush delivery are usually extras. A minimum fee covers very short files."}},
+{"@type":"Question","name":"What is the difference between clean verbatim and full verbatim?","acceptedAnswer":{"@type":"Answer","text":"Clean verbatim removes filler words, false starts and stutters so the text reads well. Full verbatim keeps every um, repetition and non-verbal sound, which takes longer and is priced higher. Legal and research work often needs full verbatim."}},
+{"@type":"Question","name":"How long does it take to transcribe one hour of audio?","acceptedAnswer":{"@type":"Answer","text":"A professional usually needs about 3 to 4 hours of work per hour of clear audio, and much more for poor audio or many speakers. Timed subtitles take longer because every line has to be synced and checked against reading speed."}},
+{"@type":"Question","name":"Does this transcription quote calculator store my data?","acceptedAnswer":{"@type":"Answer","text":"No. Everything runs in your browser and nothing is sent to a server. Your inputs are saved only in your own browser so they are still there next time."}}
+]}
+</script>
+<style>
+:root{--ink:#16181d;--muted:#5b6170;--line:#e3e5ea;--bg:#f6f7f9;--accent:#1f5eff}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+nav{max-width:1100px;margin:auto;padding:14px 20px 0;font-size:13px}nav a{color:var(--muted);margin-right:14px;text-decoration:none;display:inline-block}nav a[aria-current]{color:var(--ink);font-weight:600}
+header{padding:16px 20px 8px;max-width:1100px;margin:auto}h1{font-size:28px;margin:0 0 6px;letter-spacing:-.02em}header p{margin:0;color:var(--muted)}
+main{display:grid;grid-template-columns:minmax(300px,440px) 1fr;gap:20px;max-width:1100px;margin:16px auto;padding:0 20px}@media(max-width:820px){main{grid-template-columns:1fr}}
+.panel{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;min-width:0}
+label{display:block;font-size:12px;font-weight:600;color:var(--muted);margin:12px 0 4px;text-transform:uppercase;letter-spacing:.04em}
+input,select,textarea{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff;min-width:0}.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.addon{display:grid;grid-template-columns:22px 1fr 80px;gap:6px;align-items:center;margin-bottom:6px;font-size:14px}.addon input[type=checkbox]{width:18px;height:18px;padding:0}
+.hint{font-size:12px;color:var(--muted);margin:2px 0 6px}
+.btn{background:var(--accent);color:#fff;border:0;padding:10px 16px;border-radius:8px;font:inherit;font-weight:600;cursor:pointer;margin-top:10px}.btn.ghost{background:#fff;color:var(--accent);border:1px solid var(--line)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0 4px}.card{border:1px solid var(--line);border-radius:10px;padding:8px 10px}.card b{display:block;font-size:18px}.card span{font-size:12px;color:var(--muted)}@media(max-width:480px){.cards{grid-template-columns:1fr}}
+.doc h2{margin:0;font-size:24px;letter-spacing:-.01em}.doc h3{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:20px 0 6px;border-bottom:1px solid var(--line);padding-bottom:4px}
+.doc p,.doc li{font-size:14px}.doc ul,.doc ol{padding-left:18px;margin:4px 0}.meta{font-size:13px;color:var(--muted)}
+table.lines{width:100%;border-collapse:collapse;font-size:14px}.lines td{padding:6px 4px;border-bottom:1px solid var(--line);word-break:break-word}.lines .n{text-align:right;white-space:nowrap}.lines tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:0}
+.warn{background:#fff7e6;border:1px solid #f5d48a;border-radius:8px;padding:8px 10px;font-size:13px;margin-top:10px}
+.rfoot{font-size:11px;color:var(--muted);margin-top:18px;text-align:center}.status{font-size:13px;color:var(--muted)}
+.pro{max-width:1100px;margin:8px auto 30px;padding:0 20px}.pro .panel{display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:#101828;color:#fff;border:0}
+.pro a{background:var(--accent);color:#fff;text-decoration:none;padding:12px 18px;border-radius:8px;font-weight:600}
+.faq{max-width:820px;margin:0 auto 40px;padding:0 20px;color:var(--muted)}.faq h2{color:var(--ink);font-size:20px}.faq h3{color:var(--ink);font-size:15px;margin-bottom:2px}.faq a{color:var(--accent)}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}footer a{color:var(--muted)}
+@media print{nav,header,.inputs,.pro,.faq,footer,.noprint{display:none!important}body{background:#fff}main{display:block;margin:0;padding:0;max-width:none}.doc{border:0;padding:0}}
+</style>
+</head>
+<body>
+<nav><a href="../">Proposal generator</a><a href="./" aria-current="page">Transcription quote</a><a href="../translation-quote/">Translation quote</a><a href="../video-editing-proposal/">Video editing proposal</a><a href="../virtual-assistant-proposal/">Virtual assistant proposal</a><a href="../consulting-proposal/">Consulting proposal</a><a href="../web-design-proposal/">Web design proposal</a><a href="../app-development-proposal/">App development proposal</a><a href="../copywriting-proposal/">Copywriting proposal</a><a href="../photography-quote/">Photography quote</a><a href="../social-media-proposal/">Social media proposal</a><a href="../seo-proposal/">SEO proposal</a><a href="../graphic-design-proposal/">Graphic design proposal</a><a href="../invoice-generator/">Invoice generator</a><a href="../rate-calculator/">Rate calculator</a><a href="../project-quote-calculator/">Project quote calculator</a><a href="../sow-generator/">SOW generator</a><a href="../freelance-contract-generator/">Contract generator</a><a href="../late-fee-calculator/">Late fee calculator</a><a href="../receipt-generator/">Receipt generator</a></nav>
+<header><h1>Transcription &amp; Subtitling Quote Calculator</h1><p>Enter the runtime, number of speakers and audio quality. Get a priced quote for transcription, captions or subtitles — timestamps, speaker labels, translated subtitles, minimum fee, rush and a realistic turnaround — ready to print or paste into an email.</p></header>
+<main>
+<section class="panel inputs" aria-label="Inputs">
+<div class="row"><div><label for="me">Your name / studio</label><input id="me" value="Lena Park Transcription"></div>
+<div><label for="client">Client</label><input id="client" value="Northwind Research"></div></div>
+<label for="proj">Project / recordings</label><input id="proj" value="Customer interview recordings">
+<div class="row"><div><label for="lang">Audio language</label><input id="lang" value="English"></div>
+<div><label for="files">Number of files</label><input id="files" type="number" min="1" step="1" value="3"></div></div>
+<label for="svc">Service</label>
+<select id="svc"><option value="clean">Clean verbatim transcript</option><option value="full">Full verbatim transcript</option><option value="cap">Closed captions (same language, timed)</option><option value="sub">Transcript + timed subtitles</option></select>
+<p class="hint">Changing the service sets a typical rate per audio minute and daily output. Edit both freely.</p>
+<div class="row"><div><label for="mins">Total runtime (minutes)</label><input id="mins" type="number" min="0" step="1" value="95"></div>
+<div><label for="rate">Rate per audio minute</label><input id="rate" type="number" min="0" step="0.05" value="1.5"></div></div>
+<p class="hint">Billed per audio minute of recording, rounded up to the next full minute.</p>
+<div class="row"><div><label for="spk">Speakers</label><select id="spk"><option value="0">1–2 speakers</option><option value="15">3–4 speakers (+15%)</option><option value="25">5 or more speakers (+25%)</option></select></div>
+<div><label for="aq">Audio quality</label><select id="aq"><option value="0">Clear</option><option value="15">Some background noise or accents (+15%)</option><option value="35">Difficult audio (+35%)</option></select></div></div>
+<div class="row"><div><label for="minfee">Minimum fee per order</label><input id="minfee" type="number" min="0" step="1" value="30"></div>
+<div><label for="cap">Audio minutes per day</label><input id="cap" type="number" min="1" step="5" value="90"></div></div>
+<label>Extras (tick · rate per audio minute)</label>
+<div id="extras"></div>
+<label for="tl">Translated subtitles into (comma-separated, optional)</label><input id="tl" value="">
+<div class="row"><div><label for="tlrate">Subtitle translation per minute, per language</label><input id="tlrate" type="number" min="0" step="0.5" value="6"></div>
+<div><label for="start">Start date</label><input id="start" type="date"></div></div>
+<label class="addon" style="text-transform:none;letter-spacing:0;font-size:14px;color:var(--ink);font-weight:400"><input type="checkbox" id="rush"> <span>Rush delivery (half the turnaround)</span> <input id="rushp" type="number" min="0" step="1" value="50" aria-label="Rush fee percent"></label>
+<p class="hint">Rush fee in % of the fees above.</p>
+<div class="row"><div><label for="dep">Deposit %</label><input id="dep" type="number" min="0" max="100" step="1" value="50"></div>
+<div><label for="tax">Tax %</label><input id="tax" type="number" min="0" step="0.1" value="0"></div></div>
+<div class="row"><div><label for="cur">Currency</label><select id="cur"><option>USD</option><option>EUR</option><option>GBP</option><option>CAD</option><option>AUD</option><option>BRL</option><option>INR</option><option>PHP</option></select></div>
+<div><label for="valid">Quote valid (days)</label><input id="valid" type="number" min="1" step="1" value="14"></div></div>
+<label class="addon" style="text-transform:none;letter-spacing:0;font-size:14px;color:var(--ink);font-weight:400;grid-template-columns:22px 1fr"><input type="checkbox" id="nda" checked> <span>Include confidentiality clause</span></label>
+</section>
+<section class="panel doc" id="doc" aria-live="polite">
+<h2 id="d-title"></h2>
+<div class="meta" id="d-meta"></div>
+<div class="cards"><div class="card"><b id="c-total"></b><span>Total</span></div><div class="card"><b id="c-eff"></b><span>Per audio minute, all-in</span></div><div class="card"><b id="c-days"></b><span>Turnaround</span></div></div>
+<h3>Project</h3><ul id="d-proj"></ul>
+<h3>Process</h3><ol id="d-proc"></ol>
+<h3>Not included</h3><ul id="d-out"></ul>
+<h3>Investment</h3><table class="lines"><tbody id="d-price"></tbody></table>
+<div id="d-warn" class="warn" hidden></div>
+<h3>Payment</h3><ul id="d-pay"></ul>
+<h3>Turnaround</h3><p id="d-time"></p>
+<h3>Terms</h3><ul id="d-terms"></ul>
+<h3>Next step</h3><p id="d-next"></p>
+<div class="rfoot">Quote created with ClientKit · victorferreira196.github.io/clientkit</div>
+<div class="noprint"><button class="btn" id="print" type="button">Print / Save as PDF</button> <button class="btn ghost" id="copy" type="button">Copy as text</button> <span id="copied" class="status" role="status"></span></div>
+</section>
+</main>
+<section class="pro"><div class="panel">
+<div><strong style="font-size:18px">Quote fast. Get paid on time.</strong><br><span style="opacity:.8">ClientKit Pro: proposal, contract, invoice and payment-reminder templates — 12 ready-to-send documents.</span></div>
+<a class="buy" href="#" rel="noopener">Get Pro — $19</a></div></section>
+<section class="faq"><h2>Transcription and subtitling quotes that clients approve</h2>
+<h3>How do freelance transcriptionists price their work?</h3><p>Almost always per audio minute — the length of the recording, not your typing time. Start from a base rate for the service, then add surcharges for many speakers, accents or noisy audio, and charge timestamps, speaker labels and rush delivery as extras. A minimum fee keeps a three-minute voice memo worth your while. To find the base rate you need, work back from your target income with the <a href="../rate-calculator/">rate calculator</a>.</p>
+<h3>Clean verbatim or full verbatim?</h3><p>Clean verbatim drops filler words, false starts and stutters so the transcript reads well — right for interviews, podcasts and content. Full verbatim keeps every “um”, repetition and non-verbal sound, which is slower and is priced higher; legal, academic and UX research often require it.</p>
+<h3>How long does transcription take?</h3><p>Plan on 3–4 working hours per hour of clear audio, and more for difficult recordings. Timed captions and subtitles take longer because every line is synced and checked against reading speed. If you translate subtitles too, quote each language separately — and use the <a href="../translation-quote/">translation quote calculator</a> for documents.</p>
+<h3>Should I take a deposit?</h3><p>For new clients and large batches, yes — 30–50% before you start. Bill the balance on delivery with the <a href="../invoice-generator/">invoice generator</a>, send a <a href="../receipt-generator/">receipt</a> when paid, and add a <a href="../late-fee-calculator/">late fee</a> if payment slips.</p>
+<h3>Do I need a contract?</h3><p>For ongoing work or sensitive recordings, put confidentiality, file deletion and payment terms in a <a href="../freelance-contract-generator/">freelance contract</a> or a <a href="../sow-generator/">statement of work</a>. If you also edit the videos, the <a href="../video-editing-proposal/">video editing proposal generator</a> covers that; for monthly admin help, try the <a href="../virtual-assistant-proposal/">virtual assistant proposal</a>.</p>
+<h3>Does this transcription quote calculator store my data?</h3><p>No. Everything runs in your browser and nothing is sent to a server. Your inputs are saved only in your own browser so they are still there next time.</p></section>
+<footer>ClientKit · free tools for freelancers · <a href="../">Proposal generator</a> · <a href="../web-design-proposal/">Web design proposal</a> · <a href="../invoice-generator/">Invoice generator</a> · <a href="../rate-calculator/">Rate calculator</a> · <a href="../sow-generator/">SOW generator</a> · <a href="../freelance-contract-generator/">Contract generator</a> · <a href="../late-fee-calculator/">Late fee calculator</a> · <a href="../receipt-generator/">Receipt generator</a> · <a href="../social-media-proposal/">Social media proposal</a> · <a href="../project-quote-calculator/">Project quote calculator</a> · <a href="../app-development-proposal/">App development proposal</a> · <a href="../photography-quote/">Photography quote</a> · <a href="../copywriting-proposal/">Copywriting proposal</a> · <a href="../consulting-proposal/">Consulting proposal</a> · <a href="../translation-quote/">Translation quote</a> · <a href="../video-editing-proposal/">Video editing proposal</a> · <a href="../seo-proposal/">SEO proposal</a> · <a href="../graphic-design-proposal/">Graphic design proposal</a> · <a href="../virtual-assistant-proposal/">Virtual assistant proposal</a></footer>
+<script>
+const CHECKOUT_URL = ""; // set to the Gumroad / Lemon Squeezy product URL once the store exists
+const $=id=>document.getElementById(id);const KEY="clientkit-transcriptionquote-v1";
+const ids=["me","client","proj","lang","files","svc","mins","rate","spk","aq","minfee","cap","tl","tlrate","start","rushp","dep","tax","cur","valid"];
+const SVC={clean:{l:"Clean verbatim transcript",r:1.5,c:90,f:"DOCX and TXT"},full:{l:"Full verbatim transcript",r:2,c:60,f:"DOCX and TXT"},cap:{l:"Closed captions (same language, timed)",r:3,c:45,f:"SRT and VTT caption files"},sub:{l:"Transcript + timed subtitles",r:3.5,c:40,f:"DOCX transcript plus SRT and VTT subtitle files"}};
+const EXTRAS=[["ts","Timestamps at every speaker change",0.25,true],["spkid","Speaker names identified (not just Speaker 1, 2)",0.25,false],["sum","Short summary and key quotes per file",0.5,false],["glo","Spelling check of names and technical terms from your list",0.15,false]];
+const money=n=>{try{return new Intl.NumberFormat("en",{style:"currency",currency:$("cur").value,maximumFractionDigits:2}).format(n)}catch(e){return (+n).toFixed(2)}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const r2=n=>Math.round(n*100)/100;const num=(id,min=0)=>Math.max(min,+$(id).value||0);
+const nice=d=>d.toLocaleDateString("en",{timeZone:"UTC",year:"numeric",month:"long",day:"numeric"});
+const parse=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||"");return m?new Date(Date.UTC(+m[1],+m[2]-1,+m[3])):null};
+const addDays=(d,n)=>new Date(d.getTime()+n*864e5);
+const addBiz=(d,n)=>{let x=d,k=0;while(k<n){x=addDays(x,1);const w=x.getUTCDay();if(w!==0&&w!==6)k++}return x};
+const fmtN=n=>new Intl.NumberFormat("en").format(n);
+const selText=id=>$(id).options[$(id).selectedIndex].text;
+function buildExtras(saved){$("extras").innerHTML=EXTRAS.map(([k,l,p,on])=>{const s=saved&&saved[k];return `<div class="addon"><input type="checkbox" id="ex-${k}" aria-label="Include ${esc(l)}" ${(s?s.on:on)?"checked":""}><label for="ex-${k}" style="all:unset;font-size:14px">${esc(l)}</label><input type="number" min="0" step="0.05" id="exp-${k}" aria-label="Rate per minute for ${esc(l)}" value="${s?s.p:p}"></div>`}).join("")}
+function tlangs(){return $("tl").value.split(",").map(s=>s.trim()).filter(Boolean)}
+function calc(){const mins=Math.ceil(num("mins"));const rate=num("rate");const files=Math.max(1,Math.round(num("files",1)));
+ const spkP=+$("spk").value||0;const aqP=+$("aq").value||0;const surP=spkP+aqP;
+ const base=r2(mins*rate);const sur=r2(base*surP/100);
+ const ex=EXTRAS.filter(([k])=>$("ex-"+k).checked).map(([k,l])=>{const p=num("exp-"+k);return{k,l,p,t:r2(mins*p)}});
+ const TL=tlangs();const nT=TL.length;const tlrate=num("tlrate");const tlFee=r2(mins*tlrate*nT);
+ const raw=r2(base+sur+ex.reduce((s,e)=>s+e.t,0)+tlFee);const minfee=r2(num("minfee"));const minApplied=mins>0&&raw<minfee;const sub=minApplied?minfee:raw;
+ const rush=$("rush").checked;const rushP=num("rushp");const rushFee=rush?r2(sub*rushP/100):0;
+ const pre=r2(sub+rushFee);const taxP=num("tax");const tax=r2(pre*taxP/100);const total=r2(pre+tax);
+ const depP=Math.min(100,num("dep"));const dep=r2(total*depP/100);const bal=r2(total-dep);
+ const cap=Math.max(1,num("cap",1));const work=mins>0?Math.ceil(mins*(1+surP/100)/cap+mins*nT/60):0;const baseDays=work+(mins>0?1:0);const days=rush?Math.max(1,Math.ceil(baseDays/2)):baseDays;
+ const eff=mins>0?r2(pre/mins):0;
+ return{mins,rate,files,spkP,aqP,surP,base,sur,ex,TL,nT,tlrate,tlFee,raw,minfee,minApplied,sub,rush,rushP,rushFee,pre,taxP,tax,total,depP,dep,bal,cap,work,days,eff,valid:Math.max(1,Math.round(num("valid",1)))}}
+function data(){const c=calc();const start=parse($("start").value);const k=$("svc").value;const svc=SVC[k]||SVC.clean;const lang=$("lang").value||"the original language";
+ const proj=[`Recordings: ${$("proj").value||"—"} (${c.files} file${c.files>1?"s":""}, ${fmtN(c.mins)} audio minutes in total)`,`Language: ${lang}`,`Service: ${svc.l}`,`Speakers: ${selText("spk").replace(/ \(.*\)/,"")} · Audio: ${selText("aq").replace(/ \(.*\)/,"").toLowerCase()}`,`Delivery: ${svc.f}`];
+ c.ex.forEach(e=>proj.push(e.l));
+ if(c.nT)proj.push(`Translated subtitles: ${c.TL.join(", ")}`);
+ const proc=["You share the recordings through a secure link, with a list of names, brands and technical terms if you have one"];
+ if(k==="full")proc.push("Word-for-word transcription by a human, keeping filler words, false starts, repetitions and non-verbal sounds such as [laughs] or [crosstalk]");
+ else if(k==="cap")proc.push("Human transcription split into caption lines, timed to the audio and checked for reading speed, with sound cues for viewers who are deaf or hard of hearing");
+ else if(k==="sub")proc.push("Human transcription, then the text is split into subtitle lines, timed to the audio and checked for reading speed");
+ else proc.push("Human transcription in clean verbatim: filler words, false starts and stutters removed so it reads well, without changing the meaning");
+ if(c.nT)proc.push(`Subtitles translated into ${c.TL.join(", ")} by native speakers, keeping the original timing`);
+ proc.push("Second listening pass: unclear words checked, names and terms verified, inaudible parts marked with a timestamp");
+ proc.push(`Delivery as ${svc.f}, plus answers to any questions you have`);
+ const out=["Recordings added after work has started (quoted at the same per-minute rates)","Burning captions into the video or re-exporting video files","Translation of documents or on-screen text"];
+ if(k==="clean"||k==="full")out.push("Timed captions or subtitle files");
+ if(!c.ex.some(e=>e.k==="spkid"))out.push("Identifying speakers by name (labelled Speaker 1, Speaker 2)");
+ out.push("Certified or court transcripts");
+ const price=[];
+ if(c.minApplied)price.push([`Minimum order fee (fees below ${money(c.minfee)})`,c.minfee]);
+ else{price.push([`${fmtN(c.mins)} audio minutes × ${money(c.rate)} — ${svc.l}`,c.base]);
+  if(c.surP>0){const parts=[];if(c.spkP)parts.push(`${selText("spk").replace(/ \(.*\)/,"")} +${c.spkP}%`);if(c.aqP)parts.push(`${selText("aq").replace(/ \(.*\)/,"").toLowerCase()} +${c.aqP}%`);price.push([`Difficulty surcharge (${parts.join(", ")})`,c.sur])}
+  c.ex.forEach(e=>price.push([`${e.l} — ${fmtN(c.mins)} min × ${money(e.p)}`,e.t]));
+  if(c.nT)price.push([`Translated subtitles — ${c.nT} language${c.nT>1?"s":""} × ${fmtN(c.mins)} min × ${money(c.tlrate)}`,c.tlFee])}
+ if(c.rush)price.push([`Rush delivery (+${c.rushP}%)`,c.rushFee]);if(c.taxP>0)price.push([`Tax (${c.taxP}%)`,c.tax]);
+ const pay=[];if(c.depP>=100)pay.push(`Paid in full before work starts: ${money(c.total)}`);
+ else if(c.depP>0){pay.push(`Deposit (${c.depP}%) to book the job: ${money(c.dep)}, due${start?` by ${nice(start)}`:" before work starts"}`);pay.push(`Balance: ${money(c.bal)}, due on delivery`)}
+ else pay.push(`Full amount ${money(c.total)} due on delivery`);
+ pay.push("Invoices are payable within 14 days");
+ const dl=start&&c.days?addBiz(start,c.days):null;
+ const time=c.days?`${c.days} business day${c.days>1?"s":""}${c.rush?" (rush)":""} from receipt of all recordings${dl?` — start ${nice(start)}, delivery by ${nice(dl)}`:""}. Based on about ${fmtN(Math.round(c.cap))} audio minutes a day${c.surP?", adjusted for speakers and audio quality":""}${c.nT?", plus subtitle translation":""}, and one day for the final check.`:"Add the total runtime to estimate the turnaround.";
+ const terms=["Price is based on the runtime above; if the final recordings differ by more than 10%, the quote is adjusted at the same per-minute rates","Target accuracy is 99% on clear audio. Words that cannot be heard are marked [inaudible] with a timestamp and are not guessed","Corrections reported within 14 days of delivery are free"];
+ if($("nda").checked)terms.push("Recordings and transcripts are kept strictly confidential, used only for this job and deleted 30 days after delivery unless you ask otherwise");
+ terms.push("Copyright in the transcript and subtitle files passes to you on full payment");
+ const today=new Date();const until=addDays(new Date(Date.UTC(today.getFullYear(),today.getMonth(),today.getDate())),c.valid);
+ return{c,proj,proc,out,price,pay,time,terms,title:`${k==="cap"||k==="sub"?"Subtitling":"Transcription"} Quote — ${$("client").value||"Client"}`,meta:`Prepared by ${$("me").value||"—"} · Valid until ${nice(until)}`,
+  next:c.depP>0?"Reply “approved” to accept and I’ll send the deposit invoice and a secure upload link. Your delivery date is reserved once the deposit is paid.":"Reply “approved” and share the recordings — work starts right away."}}
+function render(){const D=data(),c=D.c;
+ $("d-title").textContent=D.title;$("d-meta").textContent=D.meta;
+ $("c-total").textContent=money(c.total);$("c-eff").textContent=c.mins?money(c.eff):"—";$("c-days").textContent=c.days?`${c.days} business day${c.days>1?"s":""}`:"—";
+ $("d-proj").innerHTML=D.proj.map(s=>`<li>${esc(s)}</li>`).join("");$("d-proc").innerHTML=D.proc.map(s=>`<li>${esc(s)}</li>`).join("");$("d-out").innerHTML=D.out.map(s=>`<li>${esc(s)}</li>`).join("");
+ $("d-price").innerHTML=D.price.map(([l,p])=>`<tr><td>${esc(l)}</td><td class="n">${money(p)}</td></tr>`).join("")+`<tr class="total"><td>Total</td><td class="n" id="d-total">${money(c.total)}</td></tr>`;
+ const w=$("d-warn");const msgs=[];const k=$("svc").value;
+ if(!c.mins)msgs.push("Enter the total runtime in minutes.");if(c.mins&&c.rate===0)msgs.push("Rate per audio minute is 0.");
+ if(c.minApplied)msgs.push(`Fees (${money(c.raw)}) are below your minimum fee, so the minimum of ${money(c.minfee)} applies.`);
+ if(c.nT&&(k==="clean"||k==="full"))msgs.push("Translated subtitles need timed subtitle files — choose captions or transcript + subtitles as the service.");
+ if(c.nT&&c.tlrate===0)msgs.push("Subtitle translation rate is 0.");
+ if(c.files>c.mins&&c.mins>0)msgs.push("More files than audio minutes — check the runtime.");
+ w.hidden=!msgs.length;w.textContent=msgs.join(" ");
+ $("d-pay").innerHTML=D.pay.map(s=>`<li>${esc(s)}</li>`).join("");$("d-time").textContent=D.time;$("d-terms").innerHTML=D.terms.map(s=>`<li>${esc(s)}</li>`).join("");$("d-next").textContent=D.next;
+ try{localStorage.setItem(KEY,JSON.stringify({...Object.fromEntries(ids.map(i=>[i,$(i).value])),rush:$("rush").checked,nda:$("nda").checked,
+  extras:Object.fromEntries(EXTRAS.map(([k])=>[k,{on:$("ex-"+k).checked,p:$("exp-"+k).value}]))}))}catch(e){}}
+function asText(){const D=data(),c=D.c;return[D.title.toUpperCase(),D.meta,"","PROJECT",...D.proj.map(s=>"- "+s),"","PROCESS",...D.proc.map((s,i)=>`${i+1}. ${s}`),"","NOT INCLUDED",...D.out.map(s=>"- "+s),"","INVESTMENT",...D.price.map(([l,p])=>`- ${l}: ${money(p)}`),`Total: ${money(c.total)}`,"","PAYMENT",...D.pay.map(s=>"- "+s),"","TURNAROUND",D.time,"","TERMS",...D.terms.map(s=>"- "+s),"","NEXT STEP",D.next].join("\n")}
+let saved=null;try{saved=JSON.parse(localStorage.getItem(KEY)||"null")}catch(e){}
+buildExtras(saved&&saved.extras);
+if(saved){ids.forEach(i=>{if(saved[i]!=null)$(i).value=saved[i]});$("rush").checked=!!saved.rush;$("nda").checked=saved.nda!==false}
+$("svc").addEventListener("change",()=>{const s=SVC[$("svc").value];if(s){$("rate").value=s.r;$("cap").value=s.c}});
+document.addEventListener("input",render);document.addEventListener("change",render);
+$("print").onclick=()=>window.print();
+$("copy").onclick=async()=>{const v=asText();try{await navigator.clipboard.writeText(v);$("copied").textContent="Copied."}catch(e){$("copied").textContent="Copy failed — select the quote and copy it manually."}};
+document.querySelectorAll(".buy").forEach(b=>{if(CHECKOUT_URL){b.href=CHECKOUT_URL}else{b.textContent="Pro pack — coming soon";b.removeAttribute("href");b.style.opacity=.7}});
+render();
+</script>
+</body>
+</html>
