@@ -3,21 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Free Payment Receipt Generator for Freelancers — Print or PDF | ClientKit</title>
-<meta name="description" content="Create a clean payment receipt for a client in seconds: line items, tax, amount paid, payment method and balance due. Print or save as PDF. Free, no signup, nothing leaves your browser.">
+<title>Free Payment Receipt Generator &amp; Template — Print or PDF, No Signup | ClientKit</title>
+<meta name="description" content="Make a professional payment receipt for a client in seconds: line items, tax, amount paid, payment method, deposit or partial payment and balance due. Auto-numbered, print or save as PDF. Free, no watermark, nothing leaves your browser.">
 <link rel="canonical" href="https://victorferreira196.github.io/clientkit/receipt-generator/">
-<meta property="og:title" content="Free Payment Receipt Generator for Freelancers">
-<meta property="og:description" content="Fill in the payment, get a printable receipt marked PAID — or PARTIALLY PAID with the balance due.">
+<meta property="og:title" content="Free Payment Receipt Generator — print or save as PDF">
+<meta property="og:description" content="Paid in full, deposit or partial payment: a clean receipt with balance due, payment method and reference. Free, no signup.">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebApplication","name":"ClientKit Payment Receipt Generator","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://victorferreira196.github.io/clientkit/receipt-generator/"}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"What is the difference between an invoice and a receipt?","acceptedAnswer":{"@type":"Answer","text":"An invoice asks the client to pay. A receipt confirms that a payment was received: it shows the amount paid, the date, the payment method and any balance still due."}},
-{"@type":"Question","name":"What should a payment receipt include?","acceptedAnswer":{"@type":"Answer","text":"Your name or business, the client, a receipt number, the payment date, what was paid for, the amount and currency, tax if any, the payment method and reference, the invoice it relates to, and the remaining balance."}},
-{"@type":"Question","name":"How do I save the receipt as a PDF?","acceptedAnswer":{"@type":"Answer","text":"Click Print / Save as PDF and choose Save as PDF as the printer. Only the receipt is printed, not the form."}},
-{"@type":"Question","name":"Does this receipt generator store my data?","acceptedAnswer":{"@type":"Answer","text":"No. Everything runs in your browser and nothing is sent to a server. Your inputs are saved only in your own browser so they are still there next time."}}
-]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What is the difference between an invoice and a receipt?", "acceptedAnswer": {"@type": "Answer", "text": "An invoice asks the client to pay. A receipt confirms that a payment was received: it shows the amount paid, the date, the payment method and any balance still due."}}, {"@type": "Question", "name": "What should a payment receipt include?", "acceptedAnswer": {"@type": "Answer", "text": "Your name or business, the client, a receipt number, the payment date, what was paid for, the amount and currency, tax if any, the payment method and reference, the invoice it settles and any balance due."}}, {"@type": "Question", "name": "Do freelancers need to give receipts?", "acceptedAnswer": {"@type": "Answer", "text": "Not always, but clients often ask for one for their accounts or expense claims, and it is expected for cash or deposit payments. Sending a receipt also closes the loop on an invoice and looks professional."}}, {"@type": "Question", "name": "Can I issue a receipt for a deposit or partial payment?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Enter the amount actually received in “Amount paid”. The receipt is marked PARTIALLY PAID and shows the balance due — useful for the deposit you asked for in your project quote or statement of work."}}, {"@type": "Question", "name": "How should I number my receipts?", "acceptedAnswer": {"@type": "Answer", "text": "Use one sequential series, such as RCPT-001, RCPT-002, and never reuse a number. Click “New receipt (next #)” after saving one and the number goes up by one and the date resets to today."}}, {"@type": "Question", "name": "How do I save the receipt as a PDF?", "acceptedAnswer": {"@type": "Answer", "text": "Click “Print / Save as PDF” and choose “Save as PDF” as the printer. Only the receipt is printed, not the form."}}, {"@type": "Question", "name": "Is this a tax document?", "acceptedAnswer": {"@type": "Answer", "text": "It is a simple proof of payment. Some countries require specific fields (tax IDs, sequential numbering, official e-invoices). Check local rules — this tool is not tax or legal advice."}}, {"@type": "Question", "name": "Does this receipt generator store my data?", "acceptedAnswer": {"@type": "Answer", "text": "No. Everything runs in your browser and nothing is sent to a server. Your inputs are saved only in your own browser so they are still there next time."}}]}
 </script>
 <style>
 :root{--ink:#16181d;--muted:#5b6170;--line:#e3e5ea;--bg:#f6f7f9;--accent:#1f5eff;--ok:#067647;--warn:#b54708}
@@ -44,12 +39,13 @@ table.lines{width:100%;border-collapse:collapse;font-size:14px}.lines th{text-al
 .faq{max-width:820px;margin:0 auto 40px;padding:0 20px;color:var(--muted)}.faq h2{color:var(--ink);font-size:20px}.faq h3{color:var(--ink);font-size:15px;margin-bottom:2px}.faq a{color:var(--accent)}
 footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}footer a{color:var(--muted)}
 @media print{nav,header,.inputs,.pro,.faq,footer,.noprint{display:none!important}body{background:#fff}main{display:block;margin:0;padding:0;max-width:none}.receipt{border:0;padding:0}}
+.related{max-width:820px;margin:0 auto 24px;padding:0 20px}.related h2{font-size:18px;margin:0 0 8px}.related ul{margin:0;padding-left:18px;color:var(--muted)}.related li{margin:4px 0}.related a{color:var(--accent)}
 </style>
 <script data-goatcounter="https://clientkitpro.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 <nav><a href="../">Proposal generator</a><a href="../consulting-proposal/">Consulting proposal</a><a href="../translation-quote/">Translation quote</a><a href="../web-design-proposal/">Web design proposal</a><a href="../app-development-proposal/">App development proposal</a><a href="../copywriting-proposal/">Copywriting proposal</a><a href="../photography-quote/">Photography quote</a><a href="../social-media-proposal/">Social media proposal</a><a href="../invoice-generator/">Invoice generator</a><a href="../rate-calculator/">Rate calculator</a><a href="../project-quote-calculator/">Project quote calculator</a><a href="../sow-generator/">SOW generator</a><a href="../freelance-contract-generator/">Contract generator</a><a href="../late-fee-calculator/">Late fee calculator</a><a href="./" aria-current="page">Receipt generator</a><a href="../video-editing-proposal/">Video editing proposal</a><a href="../seo-proposal/">SEO proposal</a><a href="../graphic-design-proposal/">Graphic design proposal</a><a href="../virtual-assistant-proposal/">Virtual assistant proposal</a><a href="../transcription-quote/">Transcription quote</a><a href="../podcast-editing-quote/">Podcast editing quote</a><a href="../email-marketing-proposal/">Email marketing proposal</a><a href="../bookkeeping-proposal/">Bookkeeping proposal</a><a href="../ux-design-proposal/">UX/UI design proposal</a></nav>
-<header><h1>Payment Receipt Generator</h1><p>Your client paid — send them a proper receipt. Fill in the payment and the receipt updates instantly. Print it or save it as a PDF.</p></header>
+<header><h1>Payment Receipt Generator</h1><p>Your client paid — send them a proper <b>payment receipt</b>. Add what was paid for, the amount received and how it was paid; the receipt shows PAID IN FULL or PARTIALLY PAID with the balance due, and the next receipt is numbered for you. Print it or save it as a PDF — free, no watermark, nothing leaves your browser.</p></header>
 <main>
 <section class="panel inputs" aria-label="Inputs">
 <label for="from">From (you / your business)</label><textarea id="from">Sam Rivera Design
@@ -79,19 +75,22 @@ billing@acme.example</textarea>
 <p class="rnotes" id="r-method"></p>
 <p class="rnotes" id="r-notes"></p>
 <div class="rfoot">Receipt created with ClientKit · victorferreira196.github.io/clientkit</div>
-<div class="noprint"><button class="btn" id="print" type="button">Print / Save as PDF</button> <button class="btn ghost" id="copy" type="button">Copy as text</button> <span id="copied" class="rnotes" role="status"></span></div>
+<div class="noprint"><button class="btn" id="print" type="button">Print / Save as PDF</button> <button class="btn ghost" id="copy" type="button">Copy as text</button> <button class="btn ghost" id="next" type="button">New receipt (next #)</button> <span id="copied" class="rnotes" role="status"></span></div>
 </section>
 </main>
 <section class="pro"><div class="panel">
-<div><strong style="font-size:18px">Look pro from proposal to final receipt.</strong><br><span style="opacity:.8">ClientKit Pro: proposal, contract, invoice and payment-reminder templates — 12 ready-to-send documents.</span></div>
-<a class="buy" href="#" rel="noopener">Get Pro — $19</a></div></section>
+<div><strong style="font-size:18px">Look pro from proposal to final receipt.</strong><br><span style="opacity:.8">ClientKit Pro: proposal, contract, invoice and payment-reminder templates — 12 ready-to-send documents.</span><span style="display:block;font-size:12px;opacity:.75;margin-top:6px">One-time $19 · instant download (PDF + editable Markdown) · secure checkout by Gumroad</span></div>
+<a class="buy" href="#" rel="noopener">Get ClientKit Pro — $19 →</a></div></section>
 <section class="faq"><h2>Payment receipts for freelancers</h2>
-<h3>What is the difference between an invoice and a receipt?</h3><p>An <a href="../invoice-generator/">invoice</a> asks the client to pay. A receipt confirms that a payment was received: it shows the amount paid, the date, the payment method and any balance still due. If the client is paying late, work out any agreed fee first with the <a href="../late-fee-calculator/">late fee calculator</a>.</p>
-<h3>What should a payment receipt include?</h3><p>Your name or business, the client, a receipt number, the payment date, what was paid for, the amount and currency, tax if any, the payment method and reference, the invoice it relates to, and the remaining balance.</p>
-<h3>Can I issue a receipt for a deposit or partial payment?</h3><p>Yes. Enter the amount actually received in “Amount paid”. The receipt is marked PARTIALLY PAID and shows the balance due — useful for the deposit set in your <a href="../freelance-contract-generator/">contract</a> or <a href="../sow-generator/">SOW</a>.</p>
+<h3>What is the difference between an invoice and a receipt?</h3><p>An <a href="../invoice-generator/">invoice</a> asks the client to pay. A receipt confirms that a payment was received: it shows the amount paid, the date, the payment method and any balance still due.</p>
+<h3>What should a payment receipt include?</h3><p>Your name or business, the client, a receipt number, the payment date, what was paid for, the amount and currency, tax if any, the payment method and reference, the invoice it settles and any balance due.</p>
+<h3>Do freelancers need to give receipts?</h3><p>Not always, but clients often ask for one for their accounts or expense claims, and it is expected for cash or deposit payments. Sending a receipt also closes the loop on an invoice and looks professional.</p>
+<h3>Can I issue a receipt for a deposit or partial payment?</h3><p>Yes. Enter the amount actually received in “Amount paid”. The receipt is marked PARTIALLY PAID and shows the balance due — useful for the deposit you asked for in your <a href="../project-quote-calculator/">project quote</a> or <a href="../sow-generator/">statement of work</a>.</p>
+<h3>How should I number my receipts?</h3><p>Use one sequential series, such as RCPT-001, RCPT-002, and never reuse a number. Click “New receipt (next #)” after saving one and the number goes up by one and the date resets to today.</p>
 <h3>How do I save the receipt as a PDF?</h3><p>Click “Print / Save as PDF” and choose “Save as PDF” as the printer. Only the receipt is printed, not the form.</p>
 <h3>Is this a tax document?</h3><p>It is a simple proof of payment. Some countries require specific fields (tax IDs, sequential numbering, official e-invoices). Check local rules — this tool is not tax or legal advice.</p>
 <h3>Does this receipt generator store my data?</h3><p>No. Everything runs in your browser and nothing is sent to a server. Your inputs are saved only in your own browser so they are still there next time.</p></section>
+<section class="related" aria-labelledby="rel-h"><h2 id="rel-h">Related free tools</h2><ul><li><a href="../invoice-generator/">Invoice generator</a> — bill the client before they pay</li><li><a href="../late-fee-calculator/">Late fee calculator</a> — when the payment is overdue</li><li><a href="../project-quote-calculator/">Project quote calculator</a> — set the deposit and balance</li><li><a href="../">Proposal generator</a> — win the next project</li></ul></section>
 <footer>ClientKit · free tools for freelancers · <a href="../">Proposal generator</a> · <a href="../invoice-generator/">Invoice generator</a> · <a href="../rate-calculator/">Rate calculator</a> · <a href="../sow-generator/">SOW generator</a> · <a href="../freelance-contract-generator/">Contract generator</a> · <a href="../late-fee-calculator/">Late fee calculator</a> · <a href="../web-design-proposal/">Web design proposal</a> · <a href="../social-media-proposal/">Social media proposal</a> · <a href="../project-quote-calculator/">Project quote calculator</a> · <a href="../app-development-proposal/">App development proposal</a> · <a href="../photography-quote/">Photography quote</a> · <a href="../copywriting-proposal/">Copywriting proposal</a> · <a href="../consulting-proposal/">Consulting proposal</a> · <a href="../translation-quote/">Translation quote</a> · <a href="../video-editing-proposal/">Video editing proposal</a> · <a href="../seo-proposal/">SEO proposal</a> · <a href="../graphic-design-proposal/">Graphic design proposal</a> · <a href="../virtual-assistant-proposal/">Virtual assistant proposal</a> · <a href="../transcription-quote/">Transcription quote</a> · <a href="../podcast-editing-quote/">Podcast editing quote</a> · <a href="../email-marketing-proposal/">Email marketing proposal</a> · <a href="../bookkeeping-proposal/">Bookkeeping proposal</a> · <a href="../ux-design-proposal/">UX/UI design proposal</a></footer>
 <script>
 const CHECKOUT_URL = "https://ferreirasimoes.gumroad.com/l/clientkit"; // ClientKit Pro on Gumroad (US$ 19)
@@ -120,10 +119,13 @@ const st=()=>$("stamp").textContent;
 let saved=null;try{saved=JSON.parse(localStorage.getItem(KEY)||"null")}catch(e){}
 if(saved){ids.forEach(i=>{if(saved[i]!=null)$(i).value=saved[i]});(saved.items&&saved.items.length?saved.items:[{d:"",q:1,p:0}]).forEach(i=>addItem(i.d,i.q,i.p))}
 else{addItem("Website redesign — milestone 2",1,1800);addItem("Extra revision round",2,150)}
-if(!$("date").value)$("date").value=new Date().toISOString().slice(0,10);
+const localISO=(d=new Date())=>{const z=n=>String(n).padStart(2,"0");return d.getFullYear()+"-"+z(d.getMonth()+1)+"-"+z(d.getDate())};
+if(!$("date").value)$("date").value=localISO();
+const nextNum=v=>{const m=/^(.*?)(\d+)(\D*)$/.exec(v||"");if(!m)return (v||"RCPT")+"-002";const n=String(+m[2]+1).padStart(m[2].length,"0");return m[1]+n+m[3]};
 $("add").onclick=()=>{addItem();render()};
 document.addEventListener("input",render);document.addEventListener("change",render);
 $("print").onclick=()=>window.print();
+$("next").onclick=()=>{$("num").value=nextNum($("num").value);$("date").value=localISO();$("paid").value="";$("ref").value="";render();$("copied").textContent="Receipt "+$("num").value+" ready — update the items.";$("num").focus()};
 $("copy").onclick=async()=>{const v=asText();try{await navigator.clipboard.writeText(v);$("copied").textContent="Copied."}catch(e){$("copied").textContent="Copy failed — select the receipt and copy it manually."}};
 document.querySelectorAll(".buy").forEach(b=>{if(CHECKOUT_URL){b.href=CHECKOUT_URL}else{b.textContent="Pro pack — coming soon";b.removeAttribute("href");b.style.opacity=.7}});
 render();

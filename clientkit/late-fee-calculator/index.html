@@ -3,21 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Late Payment Fee Calculator for Invoices — Free | ClientKit</title>
-<meta name="description" content="Calculate the late fee or interest on an overdue freelance invoice: monthly %, annual %, or flat fee, with grace period and cap. Get a ready-to-send payment reminder. Free, no signup.">
+<title>Late Fee Calculator for Overdue Invoices + Late Fee Clause — Free | ClientKit</title>
+<meta name="description" content="How much late fee can you charge on an overdue invoice? Calculate monthly %, APR or flat fees with grace period and cap, get a ready-to-paste late fee clause and a polite payment reminder email. Free, no signup.">
 <link rel="canonical" href="https://victorferreira196.github.io/clientkit/late-fee-calculator/">
-<meta property="og:title" content="Late Payment Fee Calculator — how much can I add to an overdue invoice?">
-<meta property="og:description" content="Days overdue, late fee and new total — plus a polite reminder email you can copy.">
+<meta property="og:title" content="Late Fee Calculator for Overdue Invoices — fee, clause and reminder email">
+<meta property="og:description" content="Days overdue, late fee and new total — plus a late payment clause and a polite reminder email you can copy.">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebApplication","name":"ClientKit Late Payment Fee Calculator","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://victorferreira196.github.io/clientkit/late-fee-calculator/"}
 </script>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"How do I calculate a late fee on an invoice?","acceptedAnswer":{"@type":"Answer","text":"Count the days the invoice is overdue (minus any grace period), then apply the rate in your contract: a monthly percentage prorated by days, an annual percentage prorated by days, or a flat fee. Add the fee to the unpaid amount to get the new total."}},
-{"@type":"Question","name":"What is a typical late fee for freelancers?","acceptedAnswer":{"@type":"Answer","text":"Many freelancers use 1% to 2% per month on the unpaid balance, or a small flat fee. Whatever you choose, it should be written in your contract or invoice terms before the work starts."}},
-{"@type":"Question","name":"Can I charge a late fee if it was not in my contract?","acceptedAnswer":{"@type":"Answer","text":"It is much harder. Late fees are normally enforceable only when the client agreed to them in advance, and some places set legal maximums or statutory rates. Check the rules where you and your client are based."}},
-{"@type":"Question","name":"Does this calculator store my data?","acceptedAnswer":{"@type":"Answer","text":"No. Everything runs in your browser. Your inputs are saved only in your own browser so they are still there next time."}}
-]}
+{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "How do I calculate a late fee on an invoice?", "acceptedAnswer": {"@type": "Answer", "text": "Count the days the invoice is overdue (minus any grace period), then apply the rate in your contract: a monthly percentage prorated by days, an annual percentage prorated by days, a percentage per started month, or a flat fee. Example: $2,500 at 1.5% per month, 45 days late = $2,500 × 1.5% × 45/30 = $56.25."}}, {"@type": "Question", "name": "What is a typical late fee for freelancers?", "acceptedAnswer": {"@type": "Answer", "text": "Many freelancers use 1%-2% per month on the unpaid balance, or a small flat fee. Whatever you choose, write it into your contract and on every invoice before the work starts."}}, {"@type": "Question", "name": "How do I word a late fee on my invoice?", "acceptedAnswer": {"@type": "Answer", "text": "Keep it short and specific: when payment is due, the rate, when it starts and any grace period — for example \"Payment due within 30 days. Overdue balances incur a late fee of 1.5% per month, prorated daily, starting 7 days after the due date.\" The calculator writes this clause for you from your settings."}}, {"@type": "Question", "name": "Can I charge a late fee if it was not in my contract?", "acceptedAnswer": {"@type": "Answer", "text": "It is much harder. Late fees are normally enforceable only when the client agreed to them in advance, and some places cap interest or set statutory rates for late commercial payments. Check your local rules — this tool is not legal advice."}}, {"@type": "Question", "name": "Is there a maximum late fee I can charge?", "acceptedAnswer": {"@type": "Answer", "text": "Often, yes. Many places limit interest rates or treat very high fees as penalties a court won't enforce. Use the cap field to keep the fee at a reasonable share of the invoice and check local limits before charging more than a few percent per month."}}, {"@type": "Question", "name": "Should I always add the fee?", "acceptedAnswer": {"@type": "Answer", "text": "Not necessarily. Many freelancers mention the fee in the first reminder and waive it if the client pays within a few days — it gets you paid without hurting the relationship. The reminder email below does exactly that."}}, {"@type": "Question", "name": "When should I send a payment reminder?", "acceptedAnswer": {"@type": "Answer", "text": "A friendly note a few days before the due date, a reminder on the day after it is missed, then follow-ups at 7, 14 and 30 days overdue with the late fee. Keep each one short, attach the invoice and give a clear way to pay."}}, {"@type": "Question", "name": "What if the client still does not pay?", "acceptedAnswer": {"@type": "Answer", "text": "Pause further work, send a final written notice with a deadline, then consider a collection agency or small-claims court. A signed statement of work and a deposit up front make this much rarer."}}, {"@type": "Question", "name": "Does this calculator store my data?", "acceptedAnswer": {"@type": "Answer", "text": "No. Everything runs in your browser and nothing is sent to a server. Your inputs are saved only in your own browser so they are still there next time; the \"calculate up to\" date always resets to today."}}]}
 </script>
 <style>
 :root{--ink:#16181d;--muted:#5b6170;--line:#e3e5ea;--bg:#f6f7f9;--accent:#1f5eff;--warn:#b42318}
@@ -32,18 +27,19 @@ input,select,textarea{width:100%;padding:9px 10px;border:1px solid var(--line);b
 .cards div{background:var(--bg);border-radius:10px;padding:12px}.cards b{display:block;font-size:20px}.cards span{font-size:12px;color:var(--muted)}
 .break td{padding:6px 0;border-bottom:1px solid var(--line)}.break{width:100%;border-collapse:collapse}.break td:last-child{text-align:right}
 .note{color:var(--muted);font-size:13px;margin-top:14px}.warn{color:var(--warn)}
-textarea{min-height:190px;font-size:14px;resize:vertical}
+textarea{min-height:190px;font-size:14px;resize:vertical}#clause{min-height:96px;background:#fafbfc}
 .btn{background:var(--accent);color:#fff;border:0;padding:10px 16px;border-radius:8px;font:inherit;font-weight:600;cursor:pointer;margin-top:10px}
 .pro{max-width:1100px;margin:8px auto 30px;padding:0 20px}.pro .panel{display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:#101828;color:#fff;border:0}
 .pro a{background:var(--accent);color:#fff;text-decoration:none;padding:12px 18px;border-radius:8px;font-weight:600}
 .faq{max-width:820px;margin:0 auto 40px;padding:0 20px;color:var(--muted)}.faq h2{color:var(--ink);font-size:20px}.faq h3{color:var(--ink);font-size:15px;margin-bottom:2px}.faq a{color:var(--accent)}
 footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}footer a{color:var(--muted)}
+.related{max-width:820px;margin:0 auto 24px;padding:0 20px}.related h2{font-size:18px;margin:0 0 8px}.related ul{margin:0;padding-left:18px;color:var(--muted)}.related li{margin:4px 0}.related a{color:var(--accent)}
 </style>
 <script data-goatcounter="https://clientkitpro.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </head>
 <body>
 <nav><a href="../">Proposal generator</a><a href="../consulting-proposal/">Consulting proposal</a><a href="../translation-quote/">Translation quote</a><a href="../web-design-proposal/">Web design proposal</a><a href="../app-development-proposal/">App development proposal</a><a href="../copywriting-proposal/">Copywriting proposal</a><a href="../photography-quote/">Photography quote</a><a href="../social-media-proposal/">Social media proposal</a><a href="../invoice-generator/">Invoice generator</a><a href="../rate-calculator/">Rate calculator</a><a href="../project-quote-calculator/">Project quote calculator</a><a href="../sow-generator/">SOW generator</a><a href="../freelance-contract-generator/">Contract generator</a><a href="./" aria-current="page">Late fee calculator</a><a href="../receipt-generator/">Receipt generator</a><a href="../video-editing-proposal/">Video editing proposal</a><a href="../seo-proposal/">SEO proposal</a><a href="../graphic-design-proposal/">Graphic design proposal</a><a href="../virtual-assistant-proposal/">Virtual assistant proposal</a><a href="../transcription-quote/">Transcription quote</a><a href="../podcast-editing-quote/">Podcast editing quote</a><a href="../email-marketing-proposal/">Email marketing proposal</a><a href="../bookkeeping-proposal/">Bookkeeping proposal</a><a href="../ux-design-proposal/">UX/UI design proposal</a></nav>
-<header><h1>Late Payment Fee Calculator</h1><p>How much is an overdue invoice worth today? Enter the amount, due date and your contract's late-fee terms — results and a reminder email update instantly.</p></header>
+<header><h1>Late Payment Fee Calculator</h1><p>Your client paid late? Enter the invoice amount, due date and your late-fee terms (% per month, % per year or a flat fee, with grace period and cap) to see the <b>late fee and new total due today</b>. You also get a polite payment reminder email and a <b>late fee clause</b> to paste into your next invoice or contract. Free, no signup, nothing leaves your browser.</p></header>
 <main>
 <section class="panel" aria-label="Inputs">
 <div class="row"><div><label for="cur">Currency</label><select id="cur"><option>USD</option><option>EUR</option><option>GBP</option><option>CAD</option><option>AUD</option><option>BRL</option><option>INR</option></select></div>
@@ -72,24 +68,32 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}footer a
 <p class="note" id="note"></p>
 <label for="email">Payment reminder (edit, then copy)</label>
 <textarea id="email" spellcheck="true"></textarea>
-<button class="btn" id="copy" type="button">Copy reminder</button> <span id="copied" class="note" role="status"></span>
+<button class="btn" id="copy" type="button">Copy reminder</button> <button class="btn" id="regen" type="button" hidden>Reset to updated draft</button> <span id="copied" class="note" role="status"></span>
+<label for="clause">Late fee clause for your invoice or contract</label>
+<textarea id="clause" readonly></textarea>
+<button class="btn" id="copyclause" type="button">Copy clause</button> <span id="copied2" class="note" role="status"></span>
 </section>
 </main>
 <section class="pro"><div class="panel">
-<div><strong style="font-size:18px">Stop chasing payments.</strong><br><span style="opacity:.8">ClientKit Pro: contract with late-fee clause, 3-step payment reminder sequence, scope-change form — 12 templates.</span></div>
-<a class="buy" href="#" rel="noopener">Get Pro — $19</a></div></section>
+<div><strong style="font-size:18px">Stop chasing payments.</strong><br><span style="opacity:.8">ClientKit Pro: contract with a late-fee clause, 3-step payment reminder sequence, scope-change form — 12 ready-to-send templates.</span><span style="display:block;font-size:12px;opacity:.75;margin-top:6px">One-time $19 · instant download (PDF + editable Markdown) · secure checkout by Gumroad</span></div>
+<a class="buy" href="#" rel="noopener">Get ClientKit Pro — $19 →</a></div></section>
 <section class="faq"><h2>Late fees on freelance invoices</h2>
-<h3>How do I calculate a late fee on an invoice?</h3><p>Count the days the invoice is overdue (minus any grace period), then apply the rate in your contract: a monthly percentage prorated by days, an annual percentage prorated by days, or a flat fee. Add the fee to the unpaid amount to get the new total. Once the client pays, send them a <a href="../receipt-generator/">payment receipt</a>.</p>
-<h3>What is a typical late fee for freelancers?</h3><p>Many freelancers use 1%–2% per month on the unpaid balance, or a small flat fee. Whatever you choose, write it into your <a href="../freelance-contract-generator/">contract</a> and your <a href="../invoice-generator/">invoice</a> terms before the work starts.</p>
-<h3>Can I charge a late fee if it was not in my contract?</h3><p>It is much harder. Late fees are normally enforceable only when the client agreed to them in advance, and some places cap interest or set statutory rates (the UK, for example, has a statutory interest scheme for business-to-business invoices). Check the rules where you and your client are based. This calculator is not legal advice.</p>
-<h3>Should I always add the fee?</h3><p>Not necessarily. Many freelancers mention the fee in the first reminder and waive it if the client pays within a few days — it gets you paid without hurting the relationship.</p>
-<h3>Does this calculator store my data?</h3><p>No. Everything runs in your browser. Your inputs are saved only in your own browser so they are still there next time.</p></section>
+<h3>How do I calculate a late fee on an invoice?</h3><p>Count the days the invoice is overdue (minus any grace period), then apply the rate in your contract: a monthly percentage prorated by days, an annual percentage prorated by days, a percentage per started month, or a flat fee. Example: $2,500 at 1.5% per month, 45 days late = $2,500 × 1.5% × 45/30 = $56.25.</p>
+<h3>What is a typical late fee for freelancers?</h3><p>Many freelancers use 1%–2% per month on the unpaid balance, or a small flat fee. Whatever you choose, write it into your <a href="../freelance-contract-generator/">contract</a> and on every <a href="../invoice-generator/">invoice</a> before the work starts.</p>
+<h3>How do I word a late fee on my invoice?</h3><p>Keep it short and specific: when payment is due, the rate, when it starts and any grace period — for example "Payment due within 30 days. Overdue balances incur a late fee of 1.5% per month, prorated daily, starting 7 days after the due date." The calculator writes this clause for you from your settings.</p>
+<h3>Can I charge a late fee if it was not in my contract?</h3><p>It is much harder. Late fees are normally enforceable only when the client agreed to them in advance, and some places cap interest or set statutory rates for late commercial payments. Check your local rules — this tool is not legal advice.</p>
+<h3>Is there a maximum late fee I can charge?</h3><p>Often, yes. Many places limit interest rates or treat very high fees as penalties a court won't enforce. Use the cap field to keep the fee at a reasonable share of the invoice and check local limits before charging more than a few percent per month.</p>
+<h3>Should I always add the fee?</h3><p>Not necessarily. Many freelancers mention the fee in the first reminder and waive it if the client pays within a few days — it gets you paid without hurting the relationship. The reminder email below does exactly that.</p>
+<h3>When should I send a payment reminder?</h3><p>A friendly note a few days before the due date, a reminder on the day after it is missed, then follow-ups at 7, 14 and 30 days overdue with the late fee. Keep each one short, attach the invoice and give a clear way to pay.</p>
+<h3>What if the client still does not pay?</h3><p>Pause further work, send a final written notice with a deadline, then consider a collection agency or small-claims court. A signed <a href="../sow-generator/">statement of work</a> and a deposit up front make this much rarer.</p>
+<h3>Does this calculator store my data?</h3><p>No. Everything runs in your browser and nothing is sent to a server. Your inputs are saved only in your own browser so they are still there next time; the "calculate up to" date always resets to today.</p></section>
+<section class="related" aria-labelledby="rel-h"><h2 id="rel-h">Related free tools</h2><ul><li><a href="../invoice-generator/">Invoice generator</a> — put your late fee terms on every invoice</li><li><a href="../freelance-contract-generator/">Freelance contract generator</a> — agree on payment terms and late fees up front</li><li><a href="../receipt-generator/">Receipt generator</a> — confirm the payment once it arrives</li><li><a href="../project-quote-calculator/">Project quote calculator</a> — ask for a deposit before work starts</li></ul></section>
 <footer>ClientKit · free tools for freelancers · <a href="../">Proposal generator</a> · <a href="../invoice-generator/">Invoice generator</a> · <a href="../rate-calculator/">Rate calculator</a> · <a href="../sow-generator/">SOW generator</a> · <a href="../freelance-contract-generator/">Contract generator</a> · <a href="../receipt-generator/">Receipt generator</a> · <a href="../web-design-proposal/">Web design proposal</a> · <a href="../social-media-proposal/">Social media proposal</a> · <a href="../project-quote-calculator/">Project quote calculator</a> · <a href="../app-development-proposal/">App development proposal</a> · <a href="../photography-quote/">Photography quote</a> · <a href="../copywriting-proposal/">Copywriting proposal</a> · <a href="../consulting-proposal/">Consulting proposal</a> · <a href="../translation-quote/">Translation quote</a> · <a href="../video-editing-proposal/">Video editing proposal</a> · <a href="../seo-proposal/">SEO proposal</a> · <a href="../graphic-design-proposal/">Graphic design proposal</a> · <a href="../virtual-assistant-proposal/">Virtual assistant proposal</a> · <a href="../transcription-quote/">Transcription quote</a> · <a href="../podcast-editing-quote/">Podcast editing quote</a> · <a href="../email-marketing-proposal/">Email marketing proposal</a> · <a href="../bookkeeping-proposal/">Bookkeeping proposal</a> · <a href="../ux-design-proposal/">UX/UI design proposal</a></footer>
 <script>
 const CHECKOUT_URL = "https://ferreirasimoes.gumroad.com/l/clientkit"; // ClientKit Pro on Gumroad (US$ 19)
-const $=id=>document.getElementById(id);const ids=["cur","amount","due","asof","type","rate","grace","flat","cap","inv","client","me"];const KEY="clientkit-latefee-v1";
+const $=id=>document.getElementById(id);const ids=["cur","amount","due","type","rate","grace","flat","cap","inv","client","me"];const KEY="clientkit-latefee-v1";
 const money=n=>{try{return new Intl.NumberFormat("en",{style:"currency",currency:$("cur").value}).format(n)}catch(e){return n.toFixed(2)}};
-const iso=d=>d.toISOString().slice(0,10);
+const iso=d=>{const z=n=>String(n).padStart(2,"0");return d.getFullYear()+"-"+z(d.getMonth()+1)+"-"+z(d.getDate())};
 const parse=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||"");return m?Date.UTC(+m[1],+m[2]-1,+m[3]):NaN};
 const nice=s=>{const t=parse(s);return isNaN(t)?s:new Date(t).toLocaleDateString("en",{timeZone:"UTC",year:"numeric",month:"long",day:"numeric"})};
 let emailEdited=false;
@@ -123,7 +127,18 @@ function render(){
  else if(r.charged===0){n.textContent=`Overdue by ${r.days} day(s), still inside the ${$("grace").value}-day grace period — no fee yet.`}
  else{n.textContent=`Overdue by ${r.days} day(s) as of ${nice($("asof").value)}.`+(r.capped?" Fee limited by your cap.":"")+" Only charge fees your client agreed to in your contract or invoice terms."}
  if(!emailEdited)$("email").value=draft(r);
+ $("regen").hidden=!emailEdited;
+ $("clause").value=clause(r);
  try{localStorage.setItem(KEY,JSON.stringify(Object.fromEntries(ids.map(i=>[i,$(i).value]))))}catch(e){}
+}
+function clause(r){
+ const t=r.type,rate=$("rate").value||0,flat=+$("flat").value||0,g=Math.floor(Math.max(0,+$("grace").value||0)),cap=+$("cap").value||0;
+ let s="Payment is due by the date shown on the invoice. ";
+ const start=g>0?`starting ${g} day${g===1?"":"s"} after the due date`:"starting the day after the due date";
+ if(t==="flat")s+=flat>0?`Invoices not paid in full ${g>0?`within ${g} day${g===1?"":"s"} after the due date`:"by the due date"} incur a one-time late fee of ${money(flat)}.`:"Enter a flat fee to complete this clause.";
+ else{const per={monthly:`${rate}% per month, calculated daily`,started:`${rate}% for each month or part of a month`,annual:`${rate}% per year, calculated daily`}[t];s+=`Overdue balances incur a late fee of ${per}, ${start}`+(flat>0?`, plus a one-time administration fee of ${money(flat)}`:"")+"."}
+ if(cap>0)s+=` Total late fees will not exceed ${cap}% of the invoice amount.`;
+ return s+" Late fees apply only to the unpaid balance and never exceed the maximum allowed by applicable law."
 }
 function draft(r){
  const c=$("client").value.trim()||"there",inv=$("inv").value.trim()||"my invoice",me=$("me").value.trim();
@@ -136,7 +151,9 @@ function draft(r){
 try{const s=JSON.parse(localStorage.getItem(KEY)||"null");if(s)ids.forEach(i=>{if(s[i]!=null)$(i).value=s[i]})}catch(e){}
 if(!$("asof").value)$("asof").value=iso(new Date());
 if(!$("due").value){const d=new Date();d.setDate(d.getDate()-45);$("due").value=iso(d)}
-$("email").addEventListener("input",e=>{emailEdited=true;e.stopPropagation()});
+$("email").addEventListener("input",e=>{emailEdited=true;$("regen").hidden=false;e.stopPropagation()});
+$("regen").addEventListener("click",()=>{emailEdited=false;render();$("email").focus()});
+$("copyclause").addEventListener("click",async()=>{const v=$("clause").value;try{await navigator.clipboard.writeText(v);$("copied2").textContent="Copied."}catch(e){$("clause").select();try{document.execCommand("copy");$("copied2").textContent="Copied."}catch(_){$("copied2").textContent="Select the text and copy it manually."}}});
 document.addEventListener("input",render);document.addEventListener("change",e=>{if(e.target.id!=="email")render()});
 $("copy").addEventListener("click",async()=>{const v=$("email").value;try{await navigator.clipboard.writeText(v);$("copied").textContent="Copied."}catch(e){$("email").select();try{document.execCommand("copy");$("copied").textContent="Copied."}catch(_){$("copied").textContent="Select the text and copy it manually."}}});
 document.querySelectorAll(".buy").forEach(b=>{if(CHECKOUT_URL){b.href=CHECKOUT_URL}else{b.textContent="Pro pack — coming soon";b.removeAttribute("href");b.style.opacity=.7}});
