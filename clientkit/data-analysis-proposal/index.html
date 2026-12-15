@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Free Data Analysis &amp; Dashboard Proposal Template — Power BI, Tableau, Excel | ClientKit</title>
+<meta name="description" content="Free data analysis &amp; dashboard proposal generator: price data sources, cleaning, Power BI or Tableau pages, analysis and a support retainer, with phase dates and milestone payments. No signup.">
+<link rel="canonical" href="https://victorferreira196.github.io/clientkit/data-analysis-proposal/">
+<meta property="og:title" content="Free Data Analysis & Dashboard Proposal Generator">
+<meta property="og:description" content="Pick the data sources, dashboard pages and analysis questions — get a priced data analytics proposal with phase dates, data-handling terms and milestone payments, ready to send.">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"ClientKit Data Analysis & Dashboard Proposal Generator","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"url":"https://victorferreira196.github.io/clientkit/data-analysis-proposal/"}
+</script>
+<script type="application/ld+json" id="faq-ld">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"What should a data analysis proposal include?","acceptedAnswer":{"@type":"Answer","text":"The business questions or decisions the work supports, who will use the results, the data sources and their condition, each phase of work (discovery and data audit, data preparation, dashboards, analysis, handoff and training), what is not included, the price per phase, a timeline that includes client review time and data access, milestone payments, how the client's data is handled and kept confidential, and who owns the dashboards, code and reports."}},
+{"@type":"Question","name":"How much should I charge for a Power BI or Tableau dashboard?","acceptedAnswer":{"@type":"Answer","text":"Most freelance data analysts quote a fixed project price built from the deliverables: a price per data source connected, per dataset cleaned and per dashboard page, plus fixed prices for the data model, the KPI definitions and training. Each price is the time it takes multiplied by your target hourly rate. A simple one-page dashboard on clean data can be a few hundred dollars; a multi-source dashboard with a data model and automated refresh is usually several thousand."}},
+{"@type":"Question","name":"Should I charge hourly or a fixed price for data analysis?","acceptedAnswer":{"@type":"Answer","text":"A fixed price per phase works best when the data sources and the questions are known. When the data is unknown, sell a small fixed-price data audit first and quote the rest after it. Ongoing reporting and ad-hoc questions fit a monthly retainer with a set number of hours."}},
+{"@type":"Question","name":"What if the client's data is messier than expected?","acceptedAnswer":{"@type":"Answer","text":"Put the assumption in writing. Quote cleaning per dataset, say that the price assumes the data audit findings, and state that extra sources, extra cleaning or missing data found later are quoted as a change. A paid data audit at the start is the best protection."}},
+{"@type":"Question","name":"How do I handle confidential client data as a freelancer?","acceptedAnswer":{"@type":"Answer","text":"Work in the client's own accounts and tools when you can, ask for read-only access, sign an NDA if they ask, keep copies to the minimum needed, and delete local copies at the end of the project. Write these rules into the proposal and the contract so the client knows what to expect."}},
+{"@type":"Question","name":"Who owns the dashboards, queries and code after the project?","acceptedAnswer":{"@type":"Answer","text":"Whatever the proposal and contract say. Most data freelancers transfer ownership of the dashboards, queries, notebooks and reports on final payment and keep the right to reuse general know-how and non-confidential code snippets. The client's data always stays the client's."}},
+{"@type":"Question","name":"Should I offer a monthly support retainer after the dashboard is delivered?","acceptedAnswer":{"@type":"Answer","text":"Yes. Data sources change, new questions come up and refreshes break. A small monthly retainer with a set number of hours for fixes, small changes and new questions keeps the dashboard useful and gives you recurring income. Unused hours usually do not roll over."}},
+{"@type":"Question","name":"How many revision rounds should a dashboard proposal include?","acceptedAnswer":{"@type":"Answer","text":"Two rounds per dashboard draft is common. State the price of an extra round, and make clear that new metrics, new pages or new data sources after approval are new work, not revisions."}},
+{"@type":"Question","name":"How long does a dashboard project take?","acceptedAnswer":{"@type":"Answer","text":"A one-page dashboard on one clean source can take a few days. A multi-source dashboard with a data model, five or six pages and training usually takes four to eight weeks including client review. Waiting for data access is the most common delay, so make the timeline start when access is granted."}},
+{"@type":"Question","name":"Does this proposal generator store my data?","acceptedAnswer":{"@type":"Answer","text":"No. Everything runs in your browser and nothing is sent to a server. Your inputs are saved only in your own browser so they are still there next time."}}
+]}
+</script>
+<style>
+:root{--ink:#16181d;--muted:#5b6170;--line:#e3e5ea;--bg:#f6f7f9;--accent:#1f5eff}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+nav{max-width:1100px;margin:auto;padding:14px 20px 0;font-size:13px}nav a{color:var(--muted);margin-right:14px;text-decoration:none;display:inline-block}nav a[aria-current]{color:var(--ink);font-weight:600}
+header{padding:16px 20px 8px;max-width:1100px;margin:auto}h1{font-size:28px;margin:0 0 6px;letter-spacing:-.02em}header p{margin:0;color:var(--muted)}
+main{display:grid;grid-template-columns:minmax(300px,440px) 1fr;gap:20px;max-width:1100px;margin:16px auto;padding:0 20px}@media(max-width:820px){main{grid-template-columns:1fr}}
+.panel{background:#fff;border:1px solid var(--line);border-radius:12px;padding:18px;min-width:0}
+label{display:block;font-size:12px;font-weight:600;color:var(--muted);margin:12px 0 4px;text-transform:uppercase;letter-spacing:.04em}
+input,select,textarea{width:100%;padding:9px 10px;border:1px solid var(--line);border-radius:8px;font:inherit;background:#fff;min-width:0}.row{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+textarea{min-height:60px;resize:vertical}
+.del,.colhead{display:grid;grid-template-columns:22px 1fr 58px 80px;gap:6px;align-items:center;margin-bottom:6px;font-size:14px}.del input[type=checkbox]{width:18px;height:18px;padding:0}
+.colhead{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em;margin-bottom:4px}
+.hint{font-size:12px;color:var(--muted);margin:2px 0 6px}
+.btn{background:var(--accent);color:#fff;border:0;padding:10px 16px;border-radius:8px;font:inherit;font-weight:600;cursor:pointer;margin-top:10px}.btn.ghost{background:#fff;color:var(--accent);border:1px solid var(--line)}
+.doc h2{margin:0;font-size:24px;letter-spacing:-.01em}.doc h3{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:20px 0 6px;border-bottom:1px solid var(--line);padding-bottom:4px}
+.doc p,.doc li{font-size:14px}.doc ul,.doc ol{padding-left:18px;margin:4px 0}.meta{font-size:13px;color:var(--muted)}
+table.lines{width:100%;border-collapse:collapse;font-size:14px}.lines td{padding:6px 4px;border-bottom:1px solid var(--line);word-break:break-word}.lines .n{text-align:right;white-space:nowrap}.lines tr.total td{font-weight:700;border-top:2px solid var(--ink);border-bottom:0}.lines tr.sub td{font-weight:600;color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.04em;padding-top:12px}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}.kpis div{background:var(--bg);border-radius:8px;padding:8px 10px;font-size:12px;color:var(--muted)}.kpis b{display:block;font-size:17px;color:var(--ink)}@media(max-width:480px){.kpis{grid-template-columns:1fr}}
+.warn{background:#fff7e6;border:1px solid #f5d48a;border-radius:8px;padding:8px 10px;font-size:13px;margin-top:10px}
+.rfoot{font-size:11px;color:var(--muted);margin-top:18px;text-align:center}.status{font-size:13px;color:var(--muted)}
+.pro{max-width:1100px;margin:8px auto 30px;padding:0 20px}.pro .panel{display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:#101828;color:#fff;border:0}
+.pro a{background:var(--accent);color:#fff;text-decoration:none;padding:12px 18px;border-radius:8px;font-weight:600}
+.related{max-width:820px;margin:0 auto 24px;padding:0 20px}.related h2{font-size:18px;margin:0 0 8px}.related ul{margin:0;padding-left:18px;color:var(--muted)}.related li{margin:4px 0}.related a{color:var(--accent)}
+.faq{max-width:820px;margin:0 auto 40px;padding:0 20px;color:var(--muted)}.faq h2{color:var(--ink);font-size:20px}.faq h3{color:var(--ink);font-size:15px;margin-bottom:2px}.faq a{color:var(--accent)}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}footer a{color:var(--muted)}
+@media print{nav,header,.inputs,.pro,.faq,.related,footer,.noprint{display:none!important}body{background:#fff}main{display:block;margin:0;padding:0;max-width:none}.doc{border:0;padding:0}}
+</style>
+<script data-goatcounter="https://clientkitpro.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<nav><a href="../">Proposal generator</a><a href="./" aria-current="page">Data analysis proposal</a><a href="../ux-design-proposal/">UX/UI design proposal</a><a href="../tutoring-proposal/">Tutoring proposal</a><a href="../event-planning-proposal/">Event planning proposal</a><a href="../bookkeeping-proposal/">Bookkeeping proposal</a><a href="../consulting-proposal/">Consulting proposal</a><a href="../virtual-assistant-proposal/">Virtual assistant proposal</a><a href="../email-marketing-proposal/">Email marketing proposal</a><a href="../seo-proposal/">SEO proposal</a><a href="../web-design-proposal/">Web design proposal</a><a href="../app-development-proposal/">App development proposal</a><a href="../copywriting-proposal/">Copywriting proposal</a><a href="../photography-quote/">Photography quote</a><a href="../social-media-proposal/">Social media proposal</a><a href="../translation-quote/">Translation quote</a><a href="../invoice-generator/">Invoice generator</a><a href="../rate-calculator/">Rate calculator</a><a href="../project-quote-calculator/">Project quote calculator</a><a href="../sow-generator/">SOW generator</a><a href="../freelance-contract-generator/">Contract generator</a><a href="../late-fee-calculator/">Late fee calculator</a><a href="../receipt-generator/">Receipt generator</a><a href="../video-editing-proposal/">Video editing proposal</a><a href="../graphic-design-proposal/">Graphic design proposal</a><a href="../transcription-quote/">Transcription quote</a><a href="../podcast-editing-quote/">Podcast editing quote</a><a href="../cleaning-quote/">Cleaning quote</a></nav>
+<header><h1>Data Analysis &amp; Dashboard Proposal Generator</h1><p>Price a freelance data project from its deliverables — data audit and KPI definitions, data sources, cleaning and modeling, Power BI, Tableau or Looker Studio dashboard pages, analysis questions, forecasts, training and an optional monthly support retainer. Get a proposal with phase dates, data-handling terms and milestone payments, ready to print or paste into an email.</p></header>
+<main>
+<section class="panel inputs" aria-label="Inputs">
+<div class="row"><div><label for="me">Your name / studio</label><input id="me" value="Alex Chen Analytics"></div>
+<div><label for="client">Client</label><input id="client" value="Brightside Retail"></div></div>
+<div class="row"><div><label for="product">Project name</label><input id="product" value="Sales & inventory dashboard"></div>
+<div><label for="tool">Main tool</label><select id="tool"><option>Power BI</option><option>Tableau</option><option>Looker Studio</option><option>Excel / Google Sheets</option><option>Python (Jupyter)</option><option>Metabase</option><option>SQL + your BI tool</option></select></div></div>
+<label for="ptype">Project type</label>
+<select id="ptype"><option value="dashboard">BI dashboard build (end-to-end)</option><option value="analysis">One-off analysis &amp; report</option><option value="automation">Reporting automation</option><option value="audit">Data audit &amp; KPI framework only</option></select>
+<p class="hint">Changing the project type picks typical deliverables. You can tick, untick and edit any quantity or price.</p>
+<label for="goal">Business goal</label><textarea id="goal">Give the sales and operations team one place to see revenue, margin and stock levels by store and product, updated every morning, so they stop building spreadsheets by hand and spot stock-outs before they happen.</textarea>
+<label for="users">Who will use the results</label><input id="users" value="Head of sales, store managers and the finance team">
+<label for="srcs">Data sources (names)</label><input id="srcs" value="Shopify, the POS system, inventory spreadsheet">
+<label>Deliverables</label>
+<div class="colhead"><span></span><span>Item</span><span>Qty</span><span>Price each</span></div>
+<div id="items"></div>
+<div class="row"><div><label for="rev">Revision rounds per draft</label><input id="rev" type="number" min="0" step="1" value="2"></div>
+<div><label for="revP">Extra round price</label><input id="revP" type="number" min="0" step="1" value="250"></div></div>
+<div class="row"><div><label for="review">Client review days per phase</label><input id="review" type="number" min="0" step="1" value="3"></div>
+<div><label for="rush">Rush delivery</label><select id="rush"><option value="0">No rush</option><option value="25">Rush +25% (about 20% faster)</option><option value="50">Rush +50% (about 35% faster)</option></select></div></div>
+<div class="row"><div><label for="supH">Support retainer (hours / month)</label><input id="supH" type="number" min="0" step="1" value="5"></div>
+<div><label for="supR">Support hourly rate</label><input id="supR" type="number" min="0" step="1" value="85"></div></div>
+<p class="hint">Set hours to 0 for no retainer. The retainer is billed monthly after handoff and is not part of the project total.</p>
+<div class="row"><div><label for="sched">Payment schedule</label><select id="sched"><option value="40-30-30">40% start · 30% first draft · 30% handoff</option><option value="50-50">50% start · 50% handoff</option><option value="30-40-30">30% start · 40% first draft · 30% handoff</option><option value="100">100% upfront</option></select></div>
+<div><label for="own">Ownership</label><select id="own"><option value="full">Client owns dashboards, queries &amp; code on final payment</option><option value="license">Client gets a licence; analyst keeps reusable code</option></select></div></div>
+<div class="row"><div><label for="nda">Data handling</label><select id="nda"><option value="client">Work in client's accounts, read-only; delete copies at the end</option><option value="nda">Same, plus a signed NDA before access</option><option value="local">Client sends exports; deleted 30 days after handoff</option></select></div>
+<div><label for="disc">Discount %</label><input id="disc" type="number" min="0" max="100" step="1" value="0"></div></div>
+<div class="row"><div><label for="start">Start date</label><input id="start" type="date"></div>
+<div><label for="valid">Proposal valid (days)</label><input id="valid" type="number" min="1" step="1" value="14"></div></div>
+<div class="row"><div><label for="tax">Tax %</label><input id="tax" type="number" min="0" step="0.1" value="0"></div>
+<div><label for="cur">Currency</label><select id="cur"><option>USD</option><option>EUR</option><option>GBP</option><option>CAD</option><option>AUD</option><option>BRL</option><option>INR</option></select></div></div>
+</section>
+<section class="panel doc" id="doc" aria-live="polite">
+<h2 id="d-title"></h2>
+<div class="meta" id="d-meta"></div>
+<div class="kpis"><div>Project total<b id="k-total"></b></div><div>Timeline<b id="k-days"></b></div><div>Dashboard pages<b id="k-pages"></b></div></div>
+<h3>Goal</h3><p id="d-goal"></p>
+<h3>Scope by phase</h3><div id="d-scope"></div>
+<h3>Not included</h3><ul id="d-out"></ul>
+<h3>Investment</h3><table class="lines"><tbody id="d-price"></tbody></table>
+<div id="d-warn" class="warn" hidden></div>
+<h3>Payment</h3><ul id="d-pay"></ul>
+<h3>Timeline</h3><ul id="d-time"></ul>
+<h3>Data &amp; confidentiality</h3><ul id="d-data"></ul>
+<h3>Terms</h3><ul id="d-terms"></ul>
+<h3>Next step</h3><p id="d-next"></p>
+<div class="rfoot">Proposal created with ClientKit · victorferreira196.github.io/clientkit</div>
+<div class="noprint"><button class="btn" id="print" type="button">Print / Save as PDF</button> <button class="btn ghost" id="copy" type="button">Copy as text</button> <span id="copied" class="status" role="status"></span></div>
+</section>
+</main>
+<section class="pro"><div class="panel">
+<div><strong style="font-size:18px">Dashboard approved? Get every milestone paid on time.</strong><br><span style="opacity:.8">ClientKit Pro: proposal, contract, invoice and payment-reminder templates — 12 ready-to-send documents for data analysts and other freelancers.</span><span style="display:block;font-size:12px;opacity:.75;margin-top:6px">One-time $19 · instant download (PDF + editable Markdown) · secure checkout by Gumroad</span></div>
+<a class="buy" href="#" rel="noopener">Get ClientKit Pro — $19 →</a></div></section>
+<section class="related" aria-labelledby="rel-h"><h2 id="rel-h">Related free tools</h2><ul><li><a href="../consulting-proposal/">Consulting proposal</a> — strategy work and advisory retainers</li><li><a href="../bookkeeping-proposal/">Bookkeeping proposal</a> — monthly books and financial reports</li><li><a href="../ux-design-proposal/">UX/UI design proposal</a> — when the dashboard needs a product design</li><li><a href="../sow-generator/">Statement of work generator</a> — lock the scope, sources and metrics</li><li><a href="../rate-calculator/">Hourly rate calculator</a> — the rate behind each deliverable price</li><li><a href="../invoice-generator/">Invoice generator</a> — bill each milestone and the monthly retainer</li></ul></section>
+<section class="faq"><h2>Data analysis proposals clients say yes to</h2>
+<h3>What should a data analysis proposal include?</h3><p>The business questions or decisions the work supports, who will use the results, the data sources and their condition, each phase of work — discovery and data audit, data preparation, dashboards, analysis, handoff and training — what is not included, the price per phase, a timeline that includes client review time and data access, milestone payments, how the client’s data is handled and kept confidential, and who owns the dashboards, code and reports.</p>
+<h3>How much should I charge for a Power BI or Tableau dashboard?</h3><p>Most freelance data analysts quote a fixed project price built from the deliverables: a price per data source connected, per dataset cleaned and per dashboard page, plus fixed prices for the data model, the KPI definitions and training. Each price is the time it takes × your target hourly rate — the <a href="../rate-calculator/">rate calculator</a> finds that rate and the <a href="../project-quote-calculator/">project quote calculator</a> turns hours into a fixed price. A simple one-page dashboard on clean data can be a few hundred dollars; a multi-source dashboard with a data model and automated refresh is usually several thousand.</p>
+<h3>Should I charge hourly or a fixed price for data analysis?</h3><p>A fixed price per phase works best when the data sources and the questions are known. When the data is unknown, sell a small fixed-price data audit first and quote the rest after it. Ongoing reporting and ad-hoc questions fit a monthly retainer with a set number of hours.</p>
+<h3>What if the client’s data is messier than expected?</h3><p>Put the assumption in writing. Quote cleaning per dataset, say that the price assumes the data audit findings, and state that extra sources, extra cleaning or missing data found later are quoted as a change. A paid data audit at the start is the best protection — pin the scope with a <a href="../sow-generator/">statement of work</a>.</p>
+<h3>How do I handle confidential client data as a freelancer?</h3><p>Work in the client’s own accounts and tools when you can, ask for read-only access, sign an NDA if they ask, keep copies to the minimum needed, and delete local copies at the end of the project. Write these rules into the proposal and the <a href="../freelance-contract-generator/">contract</a> so the client knows what to expect.</p>
+<h3>Who owns the dashboards, queries and code after the project?</h3><p>Whatever the proposal and contract say. Most data freelancers transfer ownership of the dashboards, queries, notebooks and reports on final payment and keep the right to reuse general know-how and non-confidential code snippets. The client’s data always stays the client’s.</p>
+<h3>Should I offer a monthly support retainer after the dashboard is delivered?</h3><p>Yes. Data sources change, new questions come up and refreshes break. A small monthly retainer with a set number of hours for fixes, small changes and new questions keeps the dashboard useful and gives you recurring income. Unused hours usually do not roll over. Bill it in advance each month with the <a href="../invoice-generator/">invoice generator</a>.</p>
+<h3>How many revision rounds should a dashboard proposal include?</h3><p>Two rounds per dashboard draft is common. State the price of an extra round, and make clear that new metrics, new pages or new data sources after approval are new work, not revisions. Add a <a href="../late-fee-calculator/">late fee</a> clause for overdue milestones.</p>
+<h3>How long does a dashboard project take?</h3><p>A one-page dashboard on one clean source can take a few days. A multi-source dashboard with a data model, five or six pages and training usually takes four to eight weeks including client review. Waiting for data access is the most common delay, so make the timeline start when access is granted.</p>
+<h3>Does this proposal generator store my data?</h3><p>No. Everything runs in your browser and nothing is sent to a server. Your inputs are saved only in your own browser so they are still there next time.</p></section>
+<footer>ClientKit · free tools for freelancers · <a href="../">Proposal generator</a> · <a href="../web-design-proposal/">Web design proposal</a> · <a href="../invoice-generator/">Invoice generator</a> · <a href="../rate-calculator/">Rate calculator</a> · <a href="../sow-generator/">SOW generator</a> · <a href="../freelance-contract-generator/">Contract generator</a> · <a href="../late-fee-calculator/">Late fee calculator</a> · <a href="../receipt-generator/">Receipt generator</a> · <a href="../social-media-proposal/">Social media proposal</a> · <a href="../project-quote-calculator/">Project quote calculator</a> · <a href="../app-development-proposal/">App development proposal</a> · <a href="../photography-quote/">Photography quote</a> · <a href="../copywriting-proposal/">Copywriting proposal</a> · <a href="../consulting-proposal/">Consulting proposal</a> · <a href="../translation-quote/">Translation quote</a> · <a href="../video-editing-proposal/">Video editing proposal</a> · <a href="../seo-proposal/">SEO proposal</a> · <a href="../graphic-design-proposal/">Graphic design proposal</a> · <a href="../virtual-assistant-proposal/">Virtual assistant proposal</a> · <a href="../transcription-quote/">Transcription quote</a> · <a href="../podcast-editing-quote/">Podcast editing quote</a> · <a href="../email-marketing-proposal/">Email marketing proposal</a> · <a href="../bookkeeping-proposal/">Bookkeeping proposal</a> · <a href="../ux-design-proposal/">UX/UI design proposal</a> · <a href="../tutoring-proposal/">Tutoring proposal</a> · <a href="../event-planning-proposal/">Event planning proposal</a> · <a href="../cleaning-quote/">Cleaning quote</a> · <a href="./">Data analysis proposal</a></footer>
+<script>
+const CHECKOUT_URL = "https://ferreirasimoes.gumroad.com/l/clientkit"; // ClientKit Pro on Gumroad (US$ 19)
+const $=id=>document.getElementById(id);const KEY="clientkit-dataanalysisproposal-v1";
+const ids=["me","client","product","tool","ptype","goal","users","srcs","rev","revP","review","rush","supH","supR","sched","own","nda","disc","start","valid","tax","cur"];
+const PHASES=[["discovery","Discovery & data audit"],["prep","Data preparation"],["dash","Dashboards & reporting"],["analysis","Analysis & insights"],["handoff","Handoff & training"]];
+// [key, label, price each, business days (per unit if perUnit), phase, perUnit]
+const ITEMS=[["kickoff","Kickoff & requirements workshop",400,1,"discovery",0],["kpi","KPI definitions & metric dictionary",600,2,"discovery",0],["audit","Data audit (sources, quality, gaps)",800,3,"discovery",0],
+ ["sources","Data source connection (per source)",250,1,"prep",1],["clean","Data cleaning & transformation (per dataset)",300,1.5,"prep",1],["model","Data model / star schema",900,3,"prep",0],["pipeline","Automated pipeline & scheduled refresh",1200,4,"prep",0],
+ ["pages","Dashboard pages (per page)",450,1.5,"dash",1],["filters","Filters, drill-downs & row-level security",500,2,"dash",0],["alerts","Automated email report / alert (per report)",150,0.5,"dash",1],
+ ["eda","Exploratory data analysis",700,3,"analysis",0],["questions","Business question analysed (per question)",400,1.5,"analysis",1],["forecast","Forecast / predictive model",1500,5,"analysis",0],["abtest","A/B test or survey analysis (per test)",500,2,"analysis",1],["report","Findings report & slide deck",600,2,"analysis",0],
+ ["docs","Documentation & data dictionary",400,1.5,"handoff",0],["training","Team training session (per session)",250,0.5,"handoff",1],["present","Results presentation call",200,0.5,"handoff",0]];
+const PRESETS={dashboard:{kickoff:1,kpi:1,audit:1,sources:3,clean:3,model:1,pipeline:1,pages:5,filters:1,docs:1,training:2},
+ analysis:{kickoff:1,audit:1,sources:1,clean:2,eda:1,questions:4,report:1,present:1},
+ automation:{kickoff:1,audit:1,sources:2,clean:2,pipeline:1,pages:2,alerts:3,docs:1,training:1},
+ audit:{kickoff:1,kpi:1,audit:1,report:1}};
+const PRODUCT={dashboard:"Sales & inventory dashboard",analysis:"Customer churn analysis",automation:"Weekly sales reporting automation",audit:"Data audit & KPI framework"};
+const SUPPORT={dashboard:5,analysis:0,automation:4,audit:0};
+const money=n=>{try{return new Intl.NumberFormat("en",{style:"currency",currency:$("cur").value,maximumFractionDigits:2}).format(n)}catch(e){return (+n).toFixed(2)}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const r2=n=>Math.round(n*100)/100;const num=(id,min=0)=>Math.max(min,+$(id).value||0);
+const nice=d=>d.toLocaleDateString("en",{timeZone:"UTC",year:"numeric",month:"long",day:"numeric"});
+const parse=s=>{const m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(s||"");return m?new Date(Date.UTC(+m[1],+m[2]-1,+m[3])):null};
+const addDays=(d,n)=>new Date(d.getTime()+n*864e5);
+const addBiz=(d,n)=>{let x=d,k=0;while(k<n){x=addDays(x,1);const w=x.getUTCDay();if(w!==0&&w!==6)k++}return x};
+const SPEED={0:1,25:0.8,50:0.65};
+function rows(saved){$("items").innerHTML=PHASES.map(([ph,pl])=>`<div class="colhead" style="margin-top:8px"><span></span><span>${esc(pl)}</span><span></span><span></span></div>`+ITEMS.filter(x=>x[4]===ph).map(([k,l,p])=>{const s=saved&&saved[k];return `<div class="del"><input type="checkbox" id="l-${k}" aria-label="Include ${esc(l)}" ${s&&s.on?"checked":""}><label for="l-${k}" style="all:unset;font-size:14px">${esc(l)}</label><input type="number" min="1" step="1" id="q-${k}" aria-label="Quantity of ${esc(l)}" value="${s?esc(s.q):1}"><input type="number" min="0" step="1" id="p-${k}" aria-label="Price each for ${esc(l)}" value="${s?esc(s.p):p}"></div>`}).join("")).join("")}
+function applyPreset(t,first){const pr=PRESETS[t]||{};ITEMS.forEach(([k])=>{$("l-"+k).checked=k in pr;if(k in pr)$("q-"+k).value=pr[k]});
+ if(!first){const prev=Object.values(PRODUCT);if(!$("product").value||prev.includes($("product").value))$("product").value=PRODUCT[t]||"";}
+ $("supH").value=SUPPORT[t]||0;if(t==="analysis"&&$("tool").value==="Power BI")$("tool").value="Python (Jupyter)";if(t!=="analysis"&&$("tool").value==="Python (Jupyter)")$("tool").value="Power BI"}
+const pick=()=>ITEMS.filter(([k])=>$("l-"+k).checked).map(([k,l,p,d,ph,per])=>{const q=per?Math.max(1,Math.round(num("q-"+k,1))):1,pr=r2(num("p-"+k));return{k,l,q,p:pr,t:r2(q*pr),d:d*(per?q:1),ph,per}});
+function calc(){const I=pick();const sub=r2(I.reduce((s,x)=>s+x.t,0));
+ const rushP=+$("rush").value||0;const rush=r2(sub*rushP/100);const gross=r2(sub+rush);
+ const discP=Math.min(100,num("disc"));const disc=r2(gross*discP/100);const net=r2(gross-disc);
+ const taxP=num("tax");const tax=r2(net*taxP/100);const total=r2(net+tax);
+ const review=Math.round(num("review"));const sp=SPEED[rushP]||1;
+ const ph=PHASES.map(([k,l])=>{const its=I.filter(x=>x.ph===k);const work=its.length?Math.max(1,Math.ceil(its.reduce((s,x)=>s+x.d,0)*sp)):0;const amt=r2(its.reduce((s,x)=>s+x.t,0));return{k,l,its,work,days:its.length?work+review:0,amt}}).filter(p=>p.its.length);
+ const days=ph.reduce((s,p)=>s+p.days,0);
+ const q=k=>I.filter(x=>x.k===k).reduce((s,x)=>s+x.q,0);
+ const supH=Math.round(num("supH")),supR=r2(num("supR")),sup=r2(supH*supR);
+ return{I,sub,rushP,rush,gross,discP,disc,net,taxP,tax,total,review,ph,days,pages:q("pages"),sources:q("sources"),cleans:q("clean"),supH,supR,sup,rev:Math.round(num("rev")),revP:r2(num("revP")),valid:Math.max(1,Math.round(num("valid",1)))}}
+const strip=l=>l.replace(/ \(per [^)]*\)/,"");
+function lineFor(x){const tool=$("tool").value,src=$("srcs").value.trim();
+ switch(x.k){case "kpi":return "Workshop to agree the KPIs, with a metric dictionary: name, definition, formula, owner and data source for each metric";
+ case "audit":return `Data audit of ${src||"the data sources"}: what exists, quality issues, gaps and a short written findings summary`;
+ case "sources":return `${x.q} data source${x.q>1?"s":""} connected${src?` (${src})`:""}`;
+ case "clean":return `Cleaning and transformation of ${x.q} dataset${x.q>1?"s":""}: duplicates, missing values, formats and joins`;
+ case "model":return `Data model in ${tool} (fact and dimension tables, relationships and core measures)`;
+ case "pipeline":return "Automated data pipeline with a scheduled refresh and a failure notification";
+ case "pages":return `${x.q} ${tool} dashboard page${x.q>1?"s":""}, designed for ${$("users").value||"the team"}`;
+ case "filters":return "Filters, drill-downs and row-level security so each user sees the right data";
+ case "alerts":return `${x.q} automated email report${x.q>1?"s":""} / alert${x.q>1?"s":""} on a schedule you choose`;
+ case "eda":return "Exploratory data analysis: distributions, trends, outliers and data issues, summarised in plain English";
+ case "questions":return `${x.q} business question${x.q>1?"s":""} analysed, each with the method, the answer and the confidence level`;
+ case "forecast":return "Forecast / predictive model with an accuracy check and the assumptions written down";
+ case "abtest":return `${x.q} A/B test or survey analysis${x.q>1?"es":""} with significance and a recommendation`;
+ case "report":return "Findings report and slide deck with recommendations ranked by impact";
+ case "docs":return "Documentation: data dictionary, refresh steps and how to add a new metric";
+ case "training":return `${x.q} training session${x.q>1?"s":""} (up to 90 minutes, recorded) for your team`;
+ case "present":return "Results presentation call with Q&A";
+ default:return x.q>1?`${x.q} × ${x.l}`:x.l}}
+function data(){const c=calc();const start=parse($("start").value);
+ const out=["Buying or licensing software, connectors or cloud storage (the client's own licences are used; anything extra is billed at cost after approval)","Fixing problems in the source systems themselves","Data entry or manual collection of missing data"];
+ if(!c.I.some(x=>x.k==="pipeline"))out.push("Automated refresh (dashboards are refreshed manually or with the tool's built-in refresh)");
+ if(!c.I.some(x=>x.ph==="analysis"))out.push("Statistical analysis or written recommendations beyond the dashboards");
+ if(!c.supH)out.push("Support after handoff (available as a monthly retainer)");
+ out.push("Data sources, metrics, pages or questions not listed above");
+ const price=[];c.ph.forEach(p=>{price.push([p.l,null,"sub"]);p.its.forEach(x=>price.push([x.q>1?`${strip(x.l)} — ${x.q} × ${money(x.p)}`:strip(x.l),x.t]))});
+ if(c.I.length){price.push(["Total",null,"sub"]);price.push(["Subtotal",c.sub]);if(c.rushP)price.push([`Rush delivery (+${c.rushP}%)`,c.rush]);if(c.discP)price.push([`Discount (−${c.discP}%)`,-c.disc]);if(c.taxP)price.push([`Tax (${c.taxP}%)`,c.tax]);price.push(["Project total",c.total,"total"])}
+ if(c.supH)price.push([`Optional support retainer after handoff — ${c.supH} h × ${money(c.supR)} per month`,c.sup]);
+ const hasDash=c.ph.some(p=>p.k==="dash"),hasAn=c.ph.some(p=>p.k==="analysis");const mid=hasDash?"When the first dashboard draft is delivered":hasAn?"When the draft findings are delivered":"";
+ const sc=$("sched").value;const parts=sc==="100"?[[100,"Upfront, before work starts"]]:sc==="50-50"?[[50,"Deposit, before work starts"],[50,"On final delivery / handoff"]]:(()=>{const [a,b,d]=sc.split("-").map(Number);return mid?[[a,"Deposit, before work starts"],[b,mid],[d,"On final delivery / handoff"]]:[[a,"Deposit, before work starts"],[b+d,"On final delivery"]]})();
+ let acc=0;const pay=parts.map(([p,w],i)=>{const amt=i===parts.length-1?r2(c.total-acc):r2(c.total*p/100);acc=r2(acc+amt);return `${p}% — ${money(amt)}: ${w}`});
+ if(c.supH)pay.push(`Support retainer: ${money(c.sup)} per month for up to ${c.supH} hours, invoiced in advance from the month after handoff; unused hours do not roll over; cancel with 30 days' notice`);
+ let d=start;const time=c.ph.map(p=>{let s="";if(d){const e=addBiz(d,p.days);s=` — ${nice(addBiz(d,1))} to ${nice(e)}`;d=e}return `${p.l}: ${p.work} business day${p.work>1?"s":""} of work + ${c.review} day${c.review===1?"":"s"} for your review${s}`});
+ if(c.ph.length)time.push(`Total: about ${c.days} business days (${Math.ceil(c.days/5)} week${Math.ceil(c.days/5)>1?"s":""})${start?`, finishing around ${nice(d)}`:" from the start date"}. The clock starts when data access is granted; late access or feedback moves the dates by the same number of days.`);
+ const nda=$("nda").value;const dat=[nda==="local"?"You send data exports through a channel you choose; I store them encrypted and delete them 30 days after handoff":"I work inside your own accounts and tools with read-only access wherever possible; any local copies are deleted at the end of the project"];
+ if(nda==="nda")dat.push("A mutual NDA is signed before I receive any access or data");
+ dat.push("Your data stays yours and is used only for this project; personal data is kept to the minimum needed and never shared with third parties","Results are only as reliable as the source data; issues found in the data audit are reported in writing before the numbers are used for decisions");
+ const own=$("own").value==="full"?`On final payment you own the dashboards, queries, notebooks and reports made for this project; I keep the right to reuse general know-how and non-confidential code`:`You receive a licence to use the dashboards and reports in your business; reusable code and templates stay mine`;
+ const terms=[`${c.rev} revision round${c.rev===1?"":"s"} included per draft; extra rounds are ${money(c.revP)} each`,"New metrics, pages, data sources or questions after a phase is approved are quoted as a change, not a revision",own,"You provide data access, a contact who knows the data and timely feedback","Work pauses if an invoice is more than 14 days overdue"];
+ const today=new Date();const until=addDays(new Date(Date.UTC(today.getFullYear(),today.getMonth(),today.getDate())),c.valid);
+ return{c,out,price,pay,time,dat,terms,title:`Data Analysis Proposal — ${$("product").value||"Project"} for ${$("client").value||"Client"}`,meta:`${$("tool").value} · Prepared by ${$("me").value||"—"} · Valid until ${nice(until)}`,
+  next:`Reply “approved” to accept and I’ll send the agreement and the deposit invoice${c.I.some(x=>x.k==="kickoff")?", then book the kickoff workshop":""}. Work starts once the deposit is paid and data access is granted.`}}
+function render(){const D=data(),c=D.c;
+ $("d-title").textContent=D.title;$("d-meta").textContent=D.meta;$("d-goal").textContent=$("goal").value+(($("users").value)?` Used by: ${$("users").value}.`:"");
+ $("k-total").textContent=money(c.total);$("k-days").textContent=c.days?`${c.days} business days`:"—";$("k-pages").textContent=String(c.pages);
+ const li=a=>a.map(s=>`<li>${esc(s)}</li>`).join("");
+ $("d-scope").innerHTML=c.ph.length?c.ph.map(p=>`<p style="margin:8px 0 2px"><strong>${esc(p.l)}</strong> · ${esc(money(p.amt))}</p><ul>${li(p.its.map(lineFor))}</ul>`).join(""):"<p>No deliverables selected.</p>";
+ $("d-out").innerHTML=li(D.out);
+ $("d-price").innerHTML=D.price.map(([l,p,k])=>k==="sub"?`<tr class="sub"><td colspan="2">${esc(l)}</td></tr>`:`<tr${k?` class="${k}"`:""}><td>${esc(l)}</td><td class="n">${esc(money(p))}</td></tr>`).join("")||`<tr class="total"><td>Total</td><td class="n">${esc(money(0))}</td></tr>`;
+ const w=[];if(!c.I.length)w.push("Tick at least one deliverable.");
+ if(c.pages&&!c.sources)w.push("Dashboard pages are ticked without any data source — add the sources the dashboard needs.");
+ if(c.pages&&!c.I.some(x=>x.k==="kpi"))w.push("No KPI definitions — agree what each metric means before building pages to avoid rework.");
+ if(c.sources&&c.cleans&&c.cleans<c.sources)w.push(`${c.sources} data sources but only ${c.cleans} dataset${c.cleans>1?"s":""} cleaned — is the rest really clean?`);
+ if((c.I.some(x=>x.k==="pipeline")||c.pages)&&!c.supH)w.push("No support retainer — automated refreshes and dashboards need upkeep when the sources change.");
+ if(c.I.some(x=>x.k==="forecast")&&!c.I.some(x=>x.k==="eda"))w.push("A forecast without exploratory analysis is risky — add EDA first.");
+ if(c.rev===0)w.push("0 revision rounds — clients almost always expect at least one.");
+ if(c.discP>=50)w.push(`A ${c.discP}% discount is unusually high.`);
+ const z=c.I.filter(x=>x.p===0);if(z.length)w.push(`Price is 0 for: ${z.map(x=>x.l).join(", ")}.`);
+ const W=$("d-warn");W.hidden=!w.length;W.textContent=w.join(" ");
+ $("d-pay").innerHTML=li(D.pay);$("d-time").innerHTML=li(D.time.length?D.time:["Add deliverables to see the timeline."]);$("d-data").innerHTML=li(D.dat);$("d-terms").innerHTML=li(D.terms);$("d-next").textContent=D.next;
+ try{localStorage.setItem(KEY,JSON.stringify({...Object.fromEntries(ids.map(i=>[i,$(i).value])),items:Object.fromEntries(ITEMS.map(([k])=>[k,{on:$("l-"+k).checked,q:$("q-"+k).value,p:$("p-"+k).value}]))}))}catch(e){}}
+function asText(){const D=data(),c=D.c;return[D.title.toUpperCase(),D.meta,"",`Project total: ${money(c.total)} · Timeline: ${c.days} business days · Dashboard pages: ${c.pages}`,"","GOAL",$("goal").value,$("users").value?`Used by: ${$("users").value}`:"","","SCOPE BY PHASE",...c.ph.flatMap(p=>[`${p.l} (${money(p.amt)}):`,...p.its.map(x=>"- "+lineFor(x))]),"","NOT INCLUDED",...D.out.map(s=>"- "+s),"","INVESTMENT",...D.price.map(([l,p,k])=>k==="sub"?`${l}:`:`- ${l}: ${money(p)}`),"","PAYMENT",...D.pay.map(s=>"- "+s),"","TIMELINE",...D.time.map(s=>"- "+s),"","DATA & CONFIDENTIALITY",...D.dat.map(s=>"- "+s),"","TERMS",...D.terms.map(s=>"- "+s),"","NEXT STEP",D.next].join("\n")}
+let saved=null;try{saved=JSON.parse(localStorage.getItem(KEY)||"null")}catch(e){}
+rows(saved&&saved.items);
+if(saved){ids.forEach(i=>{if(saved[i]!=null)$(i).value=saved[i]})}else applyPreset($("ptype").value,true);
+$("ptype").addEventListener("change",()=>applyPreset($("ptype").value));
+document.addEventListener("input",render);document.addEventListener("change",render);
+$("print").onclick=()=>window.print();
+$("copy").onclick=async()=>{const v=asText();try{await navigator.clipboard.writeText(v);$("copied").textContent="Copied."}catch(e){$("copied").textContent="Copy failed — select the proposal and copy it manually."}};
+document.querySelectorAll(".buy").forEach(b=>{if(CHECKOUT_URL){b.href=CHECKOUT_URL}else{b.textContent="Pro pack — coming soon";b.removeAttribute("href");b.style.opacity=.7}});
+render();
+</script>
+</body>
+</html>
