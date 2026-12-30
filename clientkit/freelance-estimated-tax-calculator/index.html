@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Quarterly Estimated Tax Calculator for Freelancers (Free) — 2026 Self-Employment Tax</title>
-<meta name="description" content="Free quarterly estimated tax calculator for US freelancers: self-employment tax, federal income tax with 2026 brackets, QBI, state tax, safe harbor, 1040-ES due dates and how much of each invoice to set aside. No signup.">
+<title>Quarterly Estimated Tax Calculator for Freelancers (Free) — 2026 &amp; 2027 Due Dates, Self-Employment Tax</title>
+<meta name="description" content="Free quarterly estimated tax calculator for US freelancers: self-employment tax, 2026 brackets, QBI, state tax, safe harbor, each 1040-ES payment with its due date (Q4 2026: Jan 15, 2027) as calendar reminders, and how much of each invoice to set aside.">
 <link rel="canonical" href="https://victorferreira196.github.io/clientkit/freelance-estimated-tax-calculator/">
 <meta property="og:title" content="Free Quarterly Estimated Tax Calculator for Freelancers">
 <meta property="og:description" content="Enter your freelance income and expenses — get your self-employment tax, income tax, quarterly payment amounts with due dates, safe-harbor minimum and the % of each invoice to set aside.">
@@ -106,6 +106,30 @@
 },
 {
 "@type": "Question",
+"name": "When is the Q4 2026 estimated tax payment due?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "The fourth payment for 2026 (income from September 1 to December 31) is due January 15, 2027. You can skip it if you file your 2026 return and pay the whole balance by February 1, 2027 (January 31 falls on a Sunday). The 2027 payments are due April 15, June 15 and September 15, 2027 and January 18, 2028. Click Add due dates to calendar to get reminders for the payments still ahead."
+}
+},
+{
+"@type": "Question",
+"name": "Do I have to pay estimated taxes in my first year of freelancing?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "Often not with a penalty: if you were a US citizen or resident for all of last year and owed no tax for that full year, there is no underpayment penalty this year. You still owe the full tax when you file, so set aside the percentage shown above from every payment you receive anyway."
+}
+},
+{
+"@type": "Question",
+"name": "Do I also need to pay state estimated taxes?",
+"acceptedAnswer": {
+"@type": "Answer",
+"text": "Most states with an income tax expect quarterly estimates from freelancers too, usually on the same dates as the IRS, and pay through the state tax agency’s website. The calculator splits your state tax into four equal payments; states without an income tax, such as Texas and Florida, need nothing — set the state rate to 0."
+}
+},
+{
+"@type": "Question",
 "name": "Is this calculator tax advice, and does it store my numbers?",
 "acceptedAnswer": {
 "@type": "Answer",
@@ -152,7 +176,7 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}footer a
 </head>
 <body>
 <nav><a href="../">Proposal generator</a><a href="../personal-trainer-quote/">Personal trainer quote</a><a href="../pressure-washing-quote/">Pressure washing quote</a><a href="../house-painting-quote/">House painting quote</a><a href="../handyman-quote/">Handyman quote</a><a href="./" aria-current="page">Estimated tax calculator</a><a href="../data-analysis-proposal/">Data analysis proposal</a><a href="../ux-design-proposal/">UX/UI design proposal</a><a href="../tutoring-proposal/">Tutoring proposal</a><a href="../event-planning-proposal/">Event planning proposal</a><a href="../bookkeeping-proposal/">Bookkeeping proposal</a><a href="../consulting-proposal/">Consulting proposal</a><a href="../virtual-assistant-proposal/">Virtual assistant proposal</a><a href="../email-marketing-proposal/">Email marketing proposal</a><a href="../seo-proposal/">SEO proposal</a><a href="../web-design-proposal/">Web design proposal</a><a href="../app-development-proposal/">App development proposal</a><a href="../copywriting-proposal/">Copywriting proposal</a><a href="../photography-quote/">Photography quote</a><a href="../social-media-proposal/">Social media proposal</a><a href="../translation-quote/">Translation quote</a><a href="../invoice-generator/">Invoice generator</a><a href="../rate-calculator/">Rate calculator</a><a href="../project-quote-calculator/">Project quote calculator</a><a href="../sow-generator/">SOW generator</a><a href="../freelance-contract-generator/">Contract generator</a><a href="../late-fee-calculator/">Late fee calculator</a><a href="../receipt-generator/">Receipt generator</a><a href="../video-editing-proposal/">Video editing proposal</a><a href="../graphic-design-proposal/">Graphic design proposal</a><a href="../transcription-quote/">Transcription quote</a><a href="../podcast-editing-quote/">Podcast editing quote</a><a href="../cleaning-quote/">Cleaning quote</a><a href="../lawn-care-quote/">Lawn care quote</a><a href="../pet-sitting-quote/">Pet sitting quote</a></nav>
-<header><h1>Quarterly Estimated Tax Calculator for Freelancers</h1><p>Work out how much to pay the IRS each quarter as a US freelancer, contractor or sole proprietor. Enter your expected income and expenses for the year and get your self-employment tax, federal income tax (2026 brackets), state tax, each quarterly payment with its Form 1040-ES due date, the safe-harbor minimum that avoids the underpayment penalty, and the percentage of every invoice to set aside for taxes.</p></header>
+<header><h1>Quarterly Estimated Tax Calculator for Freelancers</h1><p>Work out how much to pay the IRS each quarter as a US freelancer, contractor or sole proprietor. Enter your expected income and expenses for the year and get your self-employment tax, federal income tax (2026 brackets), state tax, each quarterly payment with its Form 1040-ES due date, the safe-harbor minimum that avoids the underpayment penalty, and the percentage of every invoice to set aside for taxes. Add the remaining due dates to your calendar in one click.</p></header>
 <main>
 <section class="panel inputs" aria-label="Inputs">
 <div class="row"><div><label for="year">Tax year</label><select id="year"><option value="2026">2026</option><option value="2027">2027 (planning estimate)</option></select></div>
@@ -191,7 +215,7 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}footer a
 <div class="inv"><div><label for="invoice">Invoice amount</label><input id="invoice" type="number" min="0" step="10" value="2500"></div><div><span class="meta">Move to your tax account</span><br><b id="k-inv"></b></div></div>
 <p class="note">Rates used: <span id="d-rates"></span></p>
 <div class="rfoot">Estimate created with ClientKit · victorferreira196.github.io/clientkit · planning estimate, not tax advice</div>
-<div class="noprint"><button class="btn" id="print" type="button">Print / Save as PDF</button> <button class="btn ghost" id="copy" type="button">Copy as text</button> <button class="btn ghost" id="reset" type="button">Reset</button> <span id="copied" class="status" role="status"></span></div>
+<div class="noprint"><button class="btn" id="print" type="button">Print / Save as PDF</button> <button class="btn ghost" id="copy" type="button">Copy as text</button> <button class="btn ghost" id="ics" type="button">Add due dates to calendar (.ics)</button> <button class="btn ghost" id="reset" type="button">Reset</button> <span id="copied" class="status" role="status"></span></div>
 </section>
 </main>
 <section class="pro"><div class="panel">
@@ -210,6 +234,9 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:20px}footer a
 <h3>What is the QBI deduction and do freelancers get it?</h3><p>The qualified business income deduction lets most sole proprietors deduct up to 20% of their business profit (after half of self-employment tax, health insurance and retirement contributions), limited to 20% of taxable income. At higher incomes, roughly above $200,000 single or $400,000 married filing jointly, it phases down and can disappear for service businesses such as consulting, so the calculator warns you when you are near that range.</p>
 <h3>How do I actually pay estimated taxes?</h3><p>Federal payments can be made online with IRS Direct Pay, through your IRS online account, by EFTPS, by debit or credit card through an approved processor, or by mailing a check with a Form 1040-ES voucher. Keep the confirmation numbers. State payments are made on your state tax agency's website.</p>
 <h3>What if my freelance income is uneven during the year?</h3><p>You can pay more in the quarters when you earn more. If most of your income arrives late in the year, the annualized income installment method (Form 2210, Schedule AI) can lower or remove the penalty for earlier quarters. A simpler habit is to move your set-aside percentage into a tax account every time a client pays (send each <a href="../invoice-generator/">invoice</a> with the tax already planned) and to rerun this calculator each quarter with an updated estimate.</p>
+<h3>When is the Q4 2026 estimated tax payment due?</h3><p>The fourth payment for 2026 (income from September 1 to December 31) is due January 15, 2027. You can skip it if you file your 2026 return and pay the whole balance by February 1, 2027 (January 31 falls on a Sunday). The 2027 payments are due April 15, June 15 and September 15, 2027 and January 18, 2028. Click <strong>Add due dates to calendar</strong> to get reminders for the payments still ahead.</p>
+<h3>Do I have to pay estimated taxes in my first year of freelancing?</h3><p>Often not with a penalty: if you were a US citizen or resident for all of last year and owed no tax for that full year, there is no underpayment penalty this year. You still owe the full tax when you file, so set aside the percentage shown above from every payment you receive anyway.</p>
+<h3>Do I also need to pay state estimated taxes?</h3><p>Most states with an income tax expect quarterly estimates from freelancers too, usually on the same dates as the IRS, and pay through the state tax agency’s website. The calculator splits your state tax into four equal payments; states without an income tax, such as Texas and Florida, need nothing — set the state rate to 0.</p>
 <h3>Is this calculator tax advice, and does it store my numbers?</h3><p>It is an estimate for planning, not tax advice: it uses the 2026 federal brackets, standard deductions and Social Security wage base, a flat state rate you enter, and it does not cover every credit or special case. Confirm your figures with a tax professional. Everything runs in your browser and nothing is sent to a server; your inputs are saved only in your own browser.</p></section>
 <footer>ClientKit · free tools for freelancers · <a href="../">Proposal generator</a> · <a href="../web-design-proposal/">Web design proposal</a> · <a href="../invoice-generator/">Invoice generator</a> · <a href="../rate-calculator/">Rate calculator</a> · <a href="../sow-generator/">SOW generator</a> · <a href="../freelance-contract-generator/">Contract generator</a> · <a href="../late-fee-calculator/">Late fee calculator</a> · <a href="../receipt-generator/">Receipt generator</a> · <a href="../social-media-proposal/">Social media proposal</a> · <a href="../project-quote-calculator/">Project quote calculator</a> · <a href="../app-development-proposal/">App development proposal</a> · <a href="../photography-quote/">Photography quote</a> · <a href="../copywriting-proposal/">Copywriting proposal</a> · <a href="../consulting-proposal/">Consulting proposal</a> · <a href="../translation-quote/">Translation quote</a> · <a href="../video-editing-proposal/">Video editing proposal</a> · <a href="../seo-proposal/">SEO proposal</a> · <a href="../graphic-design-proposal/">Graphic design proposal</a> · <a href="../virtual-assistant-proposal/">Virtual assistant proposal</a> · <a href="../transcription-quote/">Transcription quote</a> · <a href="../podcast-editing-quote/">Podcast editing quote</a> · <a href="../email-marketing-proposal/">Email marketing proposal</a> · <a href="../bookkeeping-proposal/">Bookkeeping proposal</a> · <a href="../ux-design-proposal/">UX/UI design proposal</a> · <a href="../tutoring-proposal/">Tutoring proposal</a> · <a href="../event-planning-proposal/">Event planning proposal</a> · <a href="../cleaning-quote/">Cleaning quote</a> · <a href="../data-analysis-proposal/">Data analysis proposal</a> · <a href="./">Estimated tax calculator</a> · <a href="../lawn-care-quote/">Lawn care quote</a> · <a href="../pet-sitting-quote/">Pet sitting quote</a> · <a href="../handyman-quote/">Handyman quote</a> · <a href="../house-painting-quote/">House painting quote</a> · <a href="../pressure-washing-quote/">Pressure washing quote</a> · <a href="../personal-trainer-quote/">Personal trainer quote</a></footer>
 <script>
@@ -259,7 +286,7 @@ function warnings(c){const w=[];
  if(c.paid>c.est&&c.est>0)w.push("You have already paid more than this estimate — no more federal payments are needed this year based on these numbers.");
  if($("qbi").checked&&c.tiPre>QBIHI[c.st])w.push("Your taxable income is in the range where the QBI deduction can be limited or removed for service businesses — the real deduction may be lower than shown.");
  if(c.retire>0&&c.retire>c.profit*0.25)w.push("Retirement contributions above about 20–25% of profit may exceed SEP IRA limits (a solo 401(k) allows more) — check your plan limits.");
- if(c.y==="2027")w.push("2027 uses the 2026 income tax brackets and standard deduction as a planning estimate (the 2027 figures are slightly higher, so the real tax may be a little lower). The 2027 Social Security wage base ($192,300) is applied.");
+ if(c.y==="2027")w.push("2027 uses the 2026 income tax brackets and standard deduction as a planning estimate. The IRS has announced slightly higher 2027 figures (Rev. Proc. 2026-35), so the real tax will usually be a little lower than shown. The 2027 Social Security wage base ($192,300) is applied.");
  if(c.prior===0&&$("plan").value==="safe")w.push("Enter last year's total tax to get the lower prior-year safe harbor; without it the minimum is 90% of this year's estimate.");
  return w}
 function rows(c){const calc=[["Freelance income",c.gross],["Business expenses",-c.exp],["Net profit",c.profit,"sub2"],
@@ -273,7 +300,7 @@ function rows(c){const calc=[["Freelance income",c.gross],["Business expenses",-
  calc.push(["Total federal tax (income + self-employment)",c.fed,"sub2"]);if(c.wh)calc.push(["Already withheld from wages",-c.wh]);
  calc.push([`State income tax (${c.stRate}% of freelance profit)`,c.stateTax],["Total tax this year (federal + state)",c.total,"total"]);return calc}
 function render(){const c=calc();const due=DUE[c.y];
- $("yearHint").textContent=c.y==="2026"?"Uses the official 2026 federal brackets, standard deduction and Social Security wage base.":"2027 planning estimate: 2026 brackets and standard deduction, 2027 Social Security wage base.";
+ $("yearHint").textContent=c.y==="2026"?"Uses the official 2026 federal brackets, standard deduction and Social Security wage base.":"2027 planning estimate: 2026 brackets and standard deduction (the IRS has announced slightly higher 2027 figures), 2027 Social Security wage base.";
  $("d-meta").textContent=`Tax year ${c.y} · ${$("status").selectedOptions[0].text} · ${$("plan").value==="safe"?"safe-harbor minimum":"100% of estimate"}`;
  $("k-total").textContent=money(c.total);const nx=c.q[c.nq-1];$("k-next").textContent=money(r2(nx.fed+c.stQ));$("k-pct").textContent=pct(c.setPct);
  $("d-sched").innerHTML=`<tr class="sub"><td>Quarter · due date</td><td class="n">Federal</td><td class="n">State (est.)</td></tr>`+c.q.map(x=>`<tr class="${x.past?"past":x.i===c.nq?"next":""}"><td>Q${x.i} (${PERIOD[x.i-1]}) · ${nice(due[x.i-1])}${x.past?" — passed":x.i===c.nq?" — next":""}</td><td class="n">${x.past?"in “already paid”":money(x.fed)}</td><td class="n">${money(c.stQ)}</td></tr>`).join("")+`<tr class="total"><td>Federal still to pay this year</td><td class="n">${money(c.remain)}</td><td class="n">${money(c.stateTax)}</td></tr>`;
@@ -288,6 +315,13 @@ function render(){const c=calc();const due=DUE[c.y];
  $("d-rates").textContent=`effective ${c.gross?pct(c.total/c.gross*100):"0%"} of income, ${c.profit?pct(c.total/c.profit*100):"0%"} of profit; top federal bracket ${Math.round(c.mr*100)}%; self-employment tax 15.3%.`;
  const w=warnings(c);const W=$("d-warn");W.hidden=!w.length;W.textContent=w.join(" ");
  try{localStorage.setItem(KEY,JSON.stringify({...Object.fromEntries(ids.map(i=>[i,$(i).value])),...Object.fromEntries(checks.map(i=>[i,$(i).checked]))}))}catch(e){}}
+function icsFile(){const c=calc();const due=DUE[c.y];const stamp=new Date().toISOString().replace(/[-:]/g,"").replace(/\.\d+/,"");
+ const ev=c.q.filter(x=>!x.past&&(x.fed>0||c.stQ>0)).map(x=>{const d=due[x.i-1].replace(/-/g,"");const nd=new Date(Date.UTC(+d.slice(0,4),+d.slice(4,6)-1,+d.slice(6))+864e5).toISOString().slice(0,10).replace(/-/g,"");
+  return["BEGIN:VEVENT",`UID:clientkit-esttax-${c.y}-q${x.i}@victorferreira196.github.io`,`DTSTAMP:${stamp}`,`DTSTART;VALUE=DATE:${d}`,`DTEND;VALUE=DATE:${nd}`,
+  `SUMMARY:Estimated tax Q${x.i} ${c.y} due — federal ${money(x.fed)}${c.stQ>0?` + state ${money(c.stQ)}`:""}`,
+  `DESCRIPTION:Form 1040-ES payment for tax year ${c.y}\\, Q${x.i} (${PERIOD[x.i-1]}). Pay with IRS Direct Pay\\, your IRS online account or EFTPS. Planning estimate from ClientKit — not tax advice.`,
+  "BEGIN:VALARM","ACTION:DISPLAY","DESCRIPTION:Estimated tax payment due in 3 days","TRIGGER:-P3D","END:VALARM","END:VEVENT"].join("\r\n")});
+ return{n:ev.length,text:["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//ClientKit//Estimated tax//EN","CALSCALE:GREGORIAN",...ev,"END:VCALENDAR",""].join("\r\n")}}
 function asText(){const c=calc();const due=DUE[c.y];return[`ESTIMATED TAX PLAN — TAX YEAR ${c.y}`,$("d-meta").textContent,"",`Total tax this year: ${money(c.total)} · Set aside ${pct(c.setPct)} of each invoice`,"","QUARTERLY PAYMENTS",...c.q.map(x=>`- Q${x.i} due ${nice(due[x.i-1])}: ${x.past?"passed (counted in already paid)":"federal "+money(x.fed)} · state ${money(c.stQ)}`),"","HOW IT IS CALCULATED",...rows(c).map(([l,v])=>`- ${l}: ${money(v)}`),"","SAFE HARBOR",...[...$("d-safe").querySelectorAll("li")].map(l=>"- "+l.textContent),"","Planning estimate made with ClientKit — not tax advice."].join("\n")}
 let saved=null;try{saved=JSON.parse(localStorage.getItem(KEY)||"null")}catch(e){}
 $("year").value=autoYear();$("nextq").value=autoQ($("year").value);
@@ -295,6 +329,9 @@ if(saved){ids.forEach(i=>{if(saved[i]!=null)$(i).value=saved[i]});checks.forEach
 $("year").addEventListener("change",()=>{$("nextq").value=autoQ($("year").value)});
 document.addEventListener("input",render);document.addEventListener("change",render);
 $("print").onclick=()=>window.print();
+$("ics").onclick=()=>{const f=icsFile();if(!f.n){$("copied").textContent="No payments left to schedule for this year.";return}
+ const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([f.text],{type:"text/calendar"}));a.download=`estimated-tax-${$("year").value}.ics`;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000);
+ $("copied").textContent=`Calendar file with ${f.n} due date${f.n>1?"s":""} downloaded — open it to add the reminders (3 days before each).`};
 $("reset").onclick=()=>{try{localStorage.removeItem(KEY)}catch(e){}location.reload()};
 $("copy").onclick=async()=>{const v=asText();try{await navigator.clipboard.writeText(v);$("copied").textContent="Copied."}catch(e){$("copied").textContent="Copy failed — select the plan and copy it manually."}};
 document.querySelectorAll(".buy").forEach(b=>{if(CHECKOUT_URL){b.href=CHECKOUT_URL}else{b.textContent="Pro pack — coming soon";b.removeAttribute("href");b.style.opacity=.7}});
